@@ -1,9 +1,9 @@
 # 04/26/22
 
 David O
-- What I did:
-- What I'm going to do:
-- Blockers:
+- What I did: I studied and created notes from Day 1
+- What I'm going to do: continue working on the notes and studying on trailhead
+- Blockers: still learning more about trailhead and figuring out salesforce.
 
 Carl Tullis
 * What I did: Orientation, find out what Salesforce is, and go over different technical project procedures. 
