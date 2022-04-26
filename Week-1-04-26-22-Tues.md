@@ -1,13 +1,13 @@
 # 04/26/22
 
-What i did:
-What i'm going to do:
+What I did:
+What I'm going to do:
 Blockers:
 
 
 David O
-- What i did:
-- What i'm going to do:
+- What I did:
+- What I'm going to do:
 - Blockers:
 
 Carl Tullis
@@ -16,16 +16,16 @@ Carl Tullis
 * Blockers: Time Management
 
 Joshua Scilex
-- What i did:
-- What i'm going to do:
+- What I did:
+- What I'm going to do:
 - Blockers:
 
 Clarence Vaughn
-- What i did:
-- What i'm going to do:
+- What I did:
+- What I'm going to do:
 - Blockers:
 
 Yury Pushkarev
-- What i did: Orientation + Preview of SDLC
-- What i'm going to do: Compete SDLC + set up software to prepare for coding; follow up on .net e-mail being unable to log in
+- What I did: Orientation + Preview of SDLC
+- What I'm going to do: Compete SDLC + set up the software to prepare for coding; follow up on .net e-mail being unable to log in
 - Blockers: Finding time to read
