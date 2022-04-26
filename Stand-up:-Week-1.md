@@ -1,10 +1,5 @@
 # 04/26/22
 
-What I did:
-What I'm going to do:
-Blockers:
-
-
 David O
 - What I did:
 - What I'm going to do:
@@ -30,3 +25,28 @@ Yury Pushkarev
 - What I'm going to do: Compete SDLC + set up the software to prepare for coding; follow up on .net e-mail being unable to log in
 - Blockers: Finding time to read
 # 04/27/22
+
+David O
+- What I did:
+- What I'm going to do:
+- Blockers:
+
+Carl Tullis
+- What I did:
+- What I'm going to do:
+- Blockers:
+
+Joshua Scilex
+- What I did:
+- What I'm going to do:
+- Blockers:
+
+Clarence Vaughn
+- What I did:
+- What I'm going to do:
+- Blockers:
+
+Yury Pushkarev
+- What I did:
+- What I'm going to do:
+- Blockers:
