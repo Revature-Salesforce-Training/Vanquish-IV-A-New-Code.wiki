@@ -11,8 +11,8 @@ Carl Tullis
 * Blockers: Time Management
 
 Joshua Scilex
-- What I did:
-- What I'm going to do:
+- What I did: Orientation, study SDLC, Scrum, Kanban
+- What I'm going to do: Study notes, complete Trailhead badges
 - Blockers:
 
 Clarence Vaughn
