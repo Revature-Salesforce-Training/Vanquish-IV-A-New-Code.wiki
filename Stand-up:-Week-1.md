@@ -1,106 +1,106 @@
 # 04/26/22
 
-David O
+## David O
 - What I did: I studied and created notes from Day 1
 - What I'm going to do: continue working on the notes and studying on trailhead
 - Blockers: still learning more about trailhead and figuring out salesforce.
 
-Carl Tullis
+## Carl Tullis
 * What I did: Orientation, find out what Salesforce is, and go over different technical project procedures. 
 * What I'm going to do: Study the lecture notes and prepare for QC
 * Blockers: Time Management
 
-Joshua Scilex
+## Joshua Scilex
 - What I did: Orientation, study SDLC, Scrum, Kanban
 - What I'm going to do: Study notes, complete Trailhead badges
 - Blockers:
 
-Clarence Vaughn
+## Clarence Vaughn
 - What I did: Orientation, found out about what I will be learning for the next 10 weeks
 - What I'm going to do: set up software. Start to look over material.
 - Blockers: learning curve
 
-Yury Pushkarev
+## Yury Pushkarev
 - What I did: Orientation + Preview of SDLC
 - What I'm going to do: Compete SDLC + set up the software to prepare for coding; follow up on .net e-mail being unable to log in
 - Blockers: Finding time to read
 # 04/27/22
 
-David O
+## David O
 - What I did:
 - What I'm going to do:
 - Blockers:
 
-Carl Tullis
+## Carl Tullis
 - What I did:
 - What I'm going to do:
 - Blockers:
 
-Joshua Scilex
+## Joshua Scilex
 - What I did:
 - What I'm going to do:
 - Blockers:
 
-Clarence Vaughn
+## Clarence Vaughn
 - What I did:
 - What I'm going to do:
 - Blockers:
 
-Yury Pushkarev
+## Yury Pushkarev
 - What I did:
 - What I'm going to do:
 - Blockers:
 
 # 04/28/22
 
-David O
+## David O
 - What I did:
 - What I'm going to do:
 - Blockers:
 
-Carl Tullis
+## Carl Tullis
 - What I did:
 - What I'm going to do:
 - Blockers:
 
-Joshua Scilex
+## Joshua Scilex
 - What I did:
 - What I'm going to do:
 - Blockers:
 
-Clarence Vaughn
+## Clarence Vaughn
 - What I did:
 - What I'm going to do:
 - Blockers:
 
-Yury Pushkarev
+## Yury Pushkarev
 - What I did:
 - What I'm going to do:
 - Blockers:
 
 # 04/29/22
 
-David O
+## David O
 - What I did:
 - What I'm going to do:
 - Blockers:
 
-Carl Tullis
+## Carl Tullis
 - What I did:
 - What I'm going to do:
 - Blockers:
 
-Joshua Scilex
+## Joshua Scilex
 - What I did:
 - What I'm going to do:
 - Blockers:
 
-Clarence Vaughn
+## Clarence Vaughn
 - What I did:
 - What I'm going to do:
 - Blockers:
 
-Yury Pushkarev
+## Yury Pushkarev
 - What I did:
 - What I'm going to do:
 - Blockers:
