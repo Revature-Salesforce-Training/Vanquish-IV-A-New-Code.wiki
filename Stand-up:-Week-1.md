@@ -13,7 +13,7 @@
 ## Joshua Scilex
 - What I did: Orientation, study SDLC, Scrum, Kanban
 - What I'm going to do: Study notes, complete Trailhead badges
-- Blockers:
+- Blockers: none
 
 ## Clarence Vaughn
 - What I did: Orientation, found out about what I will be learning for the next 10 weeks
