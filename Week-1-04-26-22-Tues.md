@@ -16,14 +16,14 @@ What i'm going to do:
 Blockers:
 
 Joshua Scilex
--What i did:
--What i'm going to do:
--Blockers:
+- What i did:
+- What i'm going to do:
+- Blockers:
 
 Clarence Vaughn
--What i did:
--What i'm going to do:
--Blockers:
+- What i did:
+- What i'm going to do:
+- Blockers:
 
 Yury Pushkarev
 - What i did:
