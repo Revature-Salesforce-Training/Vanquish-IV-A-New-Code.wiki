@@ -29,3 +29,4 @@ Yury Pushkarev
 - What I did: Orientation + Preview of SDLC
 - What I'm going to do: Compete SDLC + set up the software to prepare for coding; follow up on .net e-mail being unable to log in
 - Blockers: Finding time to read
+# 04/27/22
