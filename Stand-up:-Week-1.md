@@ -50,3 +50,57 @@ Yury Pushkarev
 - What I did:
 - What I'm going to do:
 - Blockers:
+
+# 04/28/22
+
+David O
+- What I did:
+- What I'm going to do:
+- Blockers:
+
+Carl Tullis
+- What I did:
+- What I'm going to do:
+- Blockers:
+
+Joshua Scilex
+- What I did:
+- What I'm going to do:
+- Blockers:
+
+Clarence Vaughn
+- What I did:
+- What I'm going to do:
+- Blockers:
+
+Yury Pushkarev
+- What I did:
+- What I'm going to do:
+- Blockers:
+
+# 04/29/22
+
+David O
+- What I did:
+- What I'm going to do:
+- Blockers:
+
+Carl Tullis
+- What I did:
+- What I'm going to do:
+- Blockers:
+
+Joshua Scilex
+- What I did:
+- What I'm going to do:
+- Blockers:
+
+Clarence Vaughn
+- What I did:
+- What I'm going to do:
+- Blockers:
+
+Yury Pushkarev
+- What I did:
+- What I'm going to do:
+- Blockers:
