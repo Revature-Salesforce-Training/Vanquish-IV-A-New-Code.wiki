@@ -11,9 +11,9 @@ David O
 - Blockers:
 
 Carl Tullis
-What i did:
-What i'm going to do:
-Blockers:
+What I did: Orientation, find out what Salesforce is, and go over different technical project procedures. 
+What I'm going to do: Study the lecture notes and 
+Blockers: Time Management
 
 Joshua Scilex
 - What i did:
