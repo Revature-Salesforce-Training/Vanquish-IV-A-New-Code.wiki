@@ -6,9 +6,9 @@ Blockers:
 
 
 David O
-What i did:
-What i'm going to do:
-Blockers:
+- What i did:
+- What i'm going to do:
+- Blockers:
 
 Carl Tullis
 What i did:
@@ -16,8 +16,8 @@ What i'm going to do:
 Blockers:
 
 Joshua Scilex
-What I did: studied SDLC, Scrum, Kanban
-What I'm going to do: 
+What i did:
+What i'm going to do:
 Blockers:
 
 Clarence Vaughn
