@@ -26,6 +26,6 @@ What i'm going to do:
 Blockers:
 
 Yury Pushkarev
-What i did:
-What i'm going to do:
-Blockers:
+- What i did:
+- What i'm going to do:
+- Blockers:
