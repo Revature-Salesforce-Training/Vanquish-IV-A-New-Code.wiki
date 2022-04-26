@@ -16,9 +16,9 @@ Joshua Scilex
 - Blockers:
 
 Clarence Vaughn
-- What I did:
-- What I'm going to do:
-- Blockers:
+- What I did: Orientation, found out about what I will be learning for the next 10 weeks
+- What I'm going to do: set up software. Start to look over material.
+- Blockers: learning curve
 
 Yury Pushkarev
 - What I did: Orientation + Preview of SDLC
