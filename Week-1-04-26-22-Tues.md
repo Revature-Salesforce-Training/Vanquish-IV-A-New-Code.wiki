@@ -16,8 +16,8 @@ What i'm going to do:
 Blockers:
 
 Joshua Scilex
-What i did:
-What i'm going to do:
+What I did: studied SDLC, Scrum, Kanban
+What I'm going to do: 
 Blockers:
 
 Clarence Vaughn
