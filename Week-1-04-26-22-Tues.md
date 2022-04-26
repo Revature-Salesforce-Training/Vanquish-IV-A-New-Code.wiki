@@ -12,7 +12,7 @@ David O
 
 Carl Tullis
 * What I did: Orientation, find out what Salesforce is, and go over different technical project procedures. 
-* What I'm going to do: Study the lecture notes and 
+* What I'm going to do: Study the lecture notes and prepare for QC
 * Blockers: Time Management
 
 Joshua Scilex
