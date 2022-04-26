@@ -26,6 +26,6 @@ Clarence Vaughn
 - Blockers:
 
 Yury Pushkarev
-- What i did:
-- What i'm going to do:
-- Blockers:
+- What i did: Orientation + Preview of SDLC
+- What i'm going to do: Compete SDLC + set up software to prepare for coding; follow up on .net e-mail being unable to log in
+- Blockers: Finding time to read
