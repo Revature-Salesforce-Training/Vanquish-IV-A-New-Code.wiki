@@ -42,9 +42,9 @@
 - Blockers:
 
 ## Clarence Vaughn
-- What I did:
-- What I'm going to do:
-- Blockers:
+- What I did: Got a great understanding of Git/GitHub, Html
+- What I'm going to do: get my trailhead badges by the end of the week
+- Blockers: RevaturePro 
 
 ## Yury Pushkarev
 - What I did: Intro to QC, set up software, followed up on revaturepro, brief foray into HTML
