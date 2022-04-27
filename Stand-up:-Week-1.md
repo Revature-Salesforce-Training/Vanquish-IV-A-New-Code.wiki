@@ -37,8 +37,8 @@
 - Blockers:
 
 ## Joshua Scilex
-- What I did:
-- What I'm going to do:
+- What I did: Built HTML page, practiced Git/GitHub, earned 2 Trailhead badges
+- What I'm going to do: further develop HTML pages, work on more Trailhead courses
 - Blockers:
 
 ## Clarence Vaughn
