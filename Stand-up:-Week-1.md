@@ -2,7 +2,7 @@
 
 ## David O
 - What I did: I studied and created notes from Day 1
-- What I'm going to do: continue working on the notes and studying on trailhead
+- What I'm going to do: continue working on the notes and studying at trailhead
 - Blockers: still learning more about trailhead and figuring out salesforce.
 
 ## Carl Tullis
@@ -16,8 +16,8 @@
 - Blockers: none
 
 ## Clarence Vaughn
-- What I did: Orientation, found out about what I will be learning for the next 10 weeks
-- What I'm going to do: set up software. Start to look over material.
+- What I did: Orientation found out about what I will be learning for the next 10 weeks
+- What I'm going to do: set up the software. Start to look over the material.
 - Blockers: learning curve
 
 ## Yury Pushkarev
@@ -28,7 +28,7 @@
 
 ## David O
 - What I did: Did study day 2 material, earned the first badge on the trailhead, designed and build the HTML page with two links.
-- What I'm going to do: present my work to the team, prepare for the second badge in trailhead, and study the day's material.
+- What I'm going to do: present my work to the team, prepare for the second badge at trailhead, and study the day's material.
 - Blockers: There is a lot of material to study so definitely no downtimes.
 
 ## Carl Tullis
@@ -40,7 +40,7 @@
 ## Joshua Scilex
 - What I did: Built HTML page, practiced Git/GitHub, earned 2 Trailhead badges
 - What I'm going to do: further develop HTML pages, work on more Trailhead courses
-- Blockers:
+- Blockers: None
 
 ## Clarence Vaughn
 - What I did: Got a great understanding of Git/GitHub, Html
@@ -48,7 +48,7 @@
 - Blockers: RevaturePro 
 
 ## Yury Pushkarev
-- What I did: Intro to QC, set up software, followed up on revaturepro, brief foray into HTML
+- What I did: Intro to QC, set up the software, followed up on revaturepro, a brief foray into HTML
 - What I'm going to do: Javascript and CSS?
 - Blockers: RevaturePro
 
