@@ -27,9 +27,9 @@
 # 04/27/22
 
 ## David O
-- What I did:
-- What I'm going to do:
-- Blockers:
+- What I did: Did study day 2 material, earned first badge on trailhead, designed and build the html page with two links.
+- What I'm going to do: present my work to the team, prepare for the second badge in trailhead, and study the days material.
+- Blockers: There is a lot of material to study so definitely no downtimes.
 
 ## Carl Tullis
 - What I did:
