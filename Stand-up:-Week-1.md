@@ -47,9 +47,9 @@
 - Blockers:
 
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do:
-- Blockers:
+- What I did: Intro to QC, set up software, followed up on revaturepro, brief foray into HTML
+- What I'm going to do: Javascript and CSS?
+- Blockers: RevaturePro
 
 # 04/28/22
 
