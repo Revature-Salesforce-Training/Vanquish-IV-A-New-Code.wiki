@@ -27,14 +27,15 @@
 # 04/27/22
 
 ## David O
-- What I did: Did study day 2 material, earned first badge on trailhead, designed and build the html page with two links.
-- What I'm going to do: present my work to the team, prepare for the second badge in trailhead, and study the days material.
+- What I did: Did study day 2 material, earned the first badge on the trailhead, designed and build the HTML page with two links.
+- What I'm going to do: present my work to the team, prepare for the second badge in trailhead, and study the day's material.
 - Blockers: There is a lot of material to study so definitely no downtimes.
 
 ## Carl Tullis
-- What I did:
-- What I'm going to do:
-- Blockers:
+- What I did: I did the Git and GitHub trailhead badge and designed and build the HTML page with 2 links.
+- What I’m going to do: Present the HTML page to the class, and work on trailhead some more to get another badge. 
+- Blockers: A lot of material to cover and I’m having trouble grasping the concepts of Git and GitHub.
+
 
 ## Joshua Scilex
 - What I did: Built HTML page, practiced Git/GitHub, earned 2 Trailhead badges
