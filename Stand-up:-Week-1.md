@@ -65,9 +65,9 @@
 - Blockers: Time Management for studying material and Git and GitHub workflow. 
 
 ## Joshua Scilex
-- What I did:
-- What I'm going to do:
-- Blockers:
+- What I did: Worked on Trailhead, practiced HTML and CSS, researched public APIs, brainstormed for P0, started my P0 branch in group repository
+- What I'm going to do: decide on concept for P0, make wireframe
+- Blockers: some difficulty with pushing local repository to remote branch
 
 ## Clarence Vaughn
 - What I did: Worked on 1st half of the project. As well as learned some cool things about JSON API
