@@ -55,14 +55,14 @@
 # 04/28/22
 
 ## David O
-- What I did: Worked Trailhead badges and 1st half of project P0
+- What I did: Worked on Trailhead badges and 1st half of project P0
 - What I'm going to do: review lecture notes, continue with the beginning of 2nd half of P0
 - Blockers: Deciding on the meaningful/contemporary data to work with on the API
 
 ## Carl Tullis
-- What I did:
-- What I'm going to do:
-- Blockers:
+- What I did: Worked on Trailhead to get more badges, learned about HTML and CSS.
+- What I'm going to do: Learn about JavaScript and its different programming capabilities. Begin work on project O. 
+- Blockers: Time Management for studying material and Git and GitHub workflow. 
 
 ## Joshua Scilex
 - What I did:
@@ -70,7 +70,7 @@
 - Blockers:
 
 ## Clarence Vaughn
-- What I did: Worked on 1st half of project. As well as learned some cool things about Json api
+- What I did: Worked on 1st half of the project. As well as learned some cool things about JSON API
 - What I'm going to do: review and study and try and get ready for next week.
 - Blockers:
 
