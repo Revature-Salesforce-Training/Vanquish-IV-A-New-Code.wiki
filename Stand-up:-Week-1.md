@@ -75,9 +75,9 @@
 - Blockers:
 
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do:
-- Blockers:
+- What I did:HTML/CSS and worked on the project
+- What I'm going to do: JavaScript, Finish Trailhead badge, Finish reading
+- Blockers: RevaturePro and Time
 
 # 04/29/22
 
@@ -103,5 +103,5 @@
 
 ## Yury Pushkarev
 - What I did:
-- What I'm going to do:
+- What I'm going to do: Finalize API call for P0
 - Blockers:
