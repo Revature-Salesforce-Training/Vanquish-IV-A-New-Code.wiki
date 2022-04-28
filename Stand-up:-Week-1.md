@@ -70,8 +70,8 @@
 - Blockers:
 
 ## Clarence Vaughn
-- What I did:
-- What I'm going to do:
+- What I did: Worked on 1st half of project. As well as learned some cool things about Json api
+- What I'm going to do: review and study and try and get ready for next week.
 - Blockers:
 
 ## Yury Pushkarev
