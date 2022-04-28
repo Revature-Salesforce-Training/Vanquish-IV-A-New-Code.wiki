@@ -55,9 +55,9 @@
 # 04/28/22
 
 ## David O
-- What I did:
-- What I'm going to do:
-- Blockers:
+- What I did: Worked Trailhead badges and 1st half of project P0
+- What I'm going to do: review lecture notes, continue with the beginning of 2nd half of P0
+- Blockers: Deciding on the meaningful/contemporary data to work with on the API
 
 ## Carl Tullis
 - What I did:
