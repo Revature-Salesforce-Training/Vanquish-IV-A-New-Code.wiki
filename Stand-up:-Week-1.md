@@ -105,3 +105,8 @@
 - What I did:
 - What I'm going to do: Finalize API call for P0
 - Blockers:
+
+## Kory Iwahashi
+- What I did:
+- What I'm going to do: Finalize API call for P0
+- Blockers:
