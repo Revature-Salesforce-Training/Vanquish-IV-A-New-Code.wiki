@@ -102,9 +102,9 @@
 - Blockers:
 
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do: Finalize API call for P0
-- Blockers:
+- What I did: Finished CSS code along, and dove into JavaScript code along.
+- What I'm going to do: Learn more about JS and hopefully finalize API call for P0
+- Blockers: Time crunch
 
 ## Kory Iwahashi
 - What I did:
