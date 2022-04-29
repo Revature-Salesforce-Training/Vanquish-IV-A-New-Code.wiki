@@ -92,9 +92,9 @@
 - Blockers: Time Management
 
 ## Joshua Scilex
-- What I did:
-- What I'm going to do:
-- Blockers:
+- What I did: created wireframe for P0, studied HTML, CSS, and JS
+- What I'm going to do: write HTML and CSS skeleton for P0, research API implementation
+- Blockers: API
 
 ## Clarence Vaughn
 - What I did:
