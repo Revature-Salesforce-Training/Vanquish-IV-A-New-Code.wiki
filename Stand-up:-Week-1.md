@@ -87,9 +87,9 @@
 - Blockers:
 
 ## Carl Tullis
-- What I did:
-- What I'm going to do:
-- Blockers:
+- What I did: I studied TrailHead and JavaScript and CSS notes.
+- What I'm going to do: Finish studying javaScript and work on the trailhead. Get the beginning of P0 done. 
+- Blockers: Time Management
 
 ## Joshua Scilex
 - What I did:
