@@ -107,6 +107,6 @@
 - Blockers: Time crunch
 
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do:
-- Blockers:
+- What I did: Added more HTML and CSS code to P0
+- What I'm going to do: Start Adding Javascript, API to P0
+- Blockers: None
