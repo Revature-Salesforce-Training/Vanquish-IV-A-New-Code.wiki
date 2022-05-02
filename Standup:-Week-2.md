@@ -2,7 +2,7 @@
  
 ## Carl Tullis
 - What I did: Work on project P0 and study for the quiz.
-- What I'm going to do: Finish project P0 slides and start studying 
+- What I'm going to do: Finish project P0 slides and start studying Salesforce CRM program
 - Blockers: Time Management with all the material.
  
 ## Clarence Vaughn
