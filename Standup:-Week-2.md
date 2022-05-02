@@ -21,9 +21,9 @@
 - Blockers: 
  
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Finished P0
+- What I'm going to do: Study for QC, project presentation
+- Blockers: How to structure powerpoint
  
 ## Yury Pushkarev
 - What I did: Worked on the API and other Javascript details
