@@ -26,9 +26,9 @@
 - Blockers: 
  
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Worked on the API and other Javascript details
+- What I'm going to do: Week 2 content
+- Blockers: no Timesheet access (will follow up on 05/02 e-mail in the afternoon)
  
 # 05/03/22
  
