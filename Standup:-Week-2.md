@@ -16,9 +16,9 @@
 - Blockers:
  
 ## Joshua Scilex
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: created HTML and CSS skeleton for P0, fetched API
+- What I'm going to do: finish up CSS formatting for P0, create presentation
+- Blockers: Slides
  
 ## Kory Iwahashi
 - What I did: Finished P0
