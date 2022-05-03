@@ -23,9 +23,9 @@
 # 05/03/22
  
 ## Carl Tullis
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
+- What I did: Finish Project P0 and presentation
+- What I'm going to do:  Learn intro to salesforce and get more trail badges.
+- Blockers: Time Management
 
 ## Joshua Scilex
 - What I did:
