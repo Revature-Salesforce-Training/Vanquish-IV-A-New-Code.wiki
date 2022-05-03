@@ -1,7 +1,6 @@
 ## Team Retrospective
--Plans for improvement
--
--
+* -Plans for improvement
+
 
 
 ## Carl Tullis
