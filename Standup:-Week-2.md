@@ -28,9 +28,9 @@
 - Blockers: Time Management
 
 ## Joshua Scilex
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Finished Project P0 and presentation
+- What I'm going to do: work on Trailhead Badges to develop foundation for SalesForce
+- Blockers: /
  
 ## Kory Iwahashi
 - What I did: Finished the powerpoint
