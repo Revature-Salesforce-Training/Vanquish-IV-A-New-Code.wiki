@@ -25,15 +25,15 @@
 > 
     function checkGuess(){
         const hueGuess = guessArray[0]
-        var guessAngle
+        let guessAngle
 
-        var guessDifference = Math.abs(hueGuess - hueGoal)
+        let guessDifference = Math.abs(hueGuess - hueGoal)
         if (guessDifference > 180){
             guessAngle = Math.abs(guessDifference - 360)
         } else {
             guessAngle = guessDifference
         }
-        var guessPercentage = Math.round(((100 - (guessAngle / 1.8)) + Number.EPSILON) * 100) / 100;
+        let guessPercentage = Math.round(((100 - (guessAngle / 1.8)) + Number.EPSILON) * 100) / 100;
         console.log(guessPercentage + '%')
 
 - Future improvements: In future projects, I definitely need to work on cleaning up the code a little, organizing everything a bit more logically and better documenting what it is I'm doing at certain points.
