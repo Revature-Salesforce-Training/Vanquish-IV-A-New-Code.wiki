@@ -83,9 +83,26 @@ The layout of my webpage was simple, but how I displayed my fetch api probably c
 - Future improvements:
 
 ## Yury Pushkarev
-- Post-Project0 retrospectives:
+- Post-Project0 retrospectives: Although I practiced presentation several times I should write a script for future ones as I stumbled several times.
 - Sample of code I am proud of:
-- Future improvements:
+#imgCSS {
+    padding:50px;
+    border: 7px;
+    border-style: dashed;
+    border-color: #D47AE8;
+    margin: 50px;
+    background: aqua;
+    background-clip: content-box;
+    box-shadow: inset 0 0 0 50px white;
+}
+
+- Future improvements: Increase complexity, interactivity and improve responsive web design.
+CSS: 
+Add media styling (increased font size when rescaling the page)
+Project previewed the way I wanted on all mobile devices except for Nexus (I would like to figure out why). 
+Better general understanding of how to manipulate html using css
+Javascript:
+	Find a way to implement If statement(s), add category selector.
  
  ## Group:
 - Post-Project0 retrospectives:
