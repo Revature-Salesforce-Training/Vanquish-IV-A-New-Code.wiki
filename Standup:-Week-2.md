@@ -38,9 +38,9 @@
 - Blockers: None
 
 ## Ruth
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Working on PO, gathered files for presentation, edit Github page,
+- What I'm going to do: prepare for the presentation, finish some activities with Github, others
+- Blockers:  API- bugs, trying to manage ways to handle it.
 
  
 ## Yury Pushkarev
