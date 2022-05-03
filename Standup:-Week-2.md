@@ -33,9 +33,9 @@
 - Blockers: 
  
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Finished the powerpoint
+- What I'm going to do: Study the next section, do trailhead badges
+- Blockers: None
 
 ## Ruth
 - What I did:
