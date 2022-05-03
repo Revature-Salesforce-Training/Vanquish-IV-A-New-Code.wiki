@@ -42,7 +42,6 @@
 - What I'm going to do: prepare for the presentation, finish some activities with Github, others
 - Blockers:  API- bugs, trying to manage ways to handle it.
 
- 
 ## Yury Pushkarev
 - What I did: Quizzez, finished and submitted P0, gathered print material for the upcoming week, timesheet + outlook access.
 - What I'm going to do: P0 Presentation, Week 2 material
@@ -65,7 +64,7 @@
 - What I'm going to do: 
 - Blockers: 
 
-## Ruth
+## Ruth Russell
 - What I did:
 - What I'm going to do: 
 - Blockers: 
@@ -92,7 +91,7 @@
 - What I'm going to do: 
 - Blockers: 
 
-## Ruth
+## Ruth Russell
 - What I did:
 - What I'm going to do: 
 - Blockers: 
@@ -119,7 +118,7 @@
 - What I'm going to do: 
 - Blockers: 
  
-## Ruth
+## Ruth Russell
 - What I did:
 - What I'm going to do: 
 - Blockers: 
