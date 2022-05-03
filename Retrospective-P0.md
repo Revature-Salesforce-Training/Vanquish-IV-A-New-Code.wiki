@@ -24,9 +24,42 @@
 - Future improvements:
  
 ## Kory Iwahashi
-- Post-Project0 retrospectives:
-- Sample of code I am proud of:
+
+- Post-Project0 retrospectives: 
+
+Overall felt pretty good about my project. The HTML and CSS I had no problem implementing as I've created a few of my own websites in the past. The javascript I needed a refresher for but wasn't too bad. The hardest challenge of the project was implementing the fetch api and asynchronous function. I have called data from a public API in the past, but through the use of Node JS and callback functions. Fetch api, promises, and async functions were new to me so it was a bit challenging, but I eventually figured it out. 
+
+- Sample of code I am proud of: 
+
+let searchBtn = document.querySelector('#search-button');
+searchBtn.addEventListener('click', fetchResults);
+
+async function fetchResults (){
+    try {
+        let api = "c50a97c8b5f6224e487ca758f4df264e";
+        let city = document.querySelector('#cityID').value;
+        let state = document.querySelector('#countryID').value;
+        let results = await fetch('https://api.openweathermap.org/data/2.5/weather?q=' + city + ',' + state + '&appid=' + api)
+        let parsedresults = await results.json();  // convert to json
+        console.log(parsedresults);
+        let searchresults = document.querySelector('.search-results');
+        searchresults.innerHTML = '';
+        let kelvin = parsedresults.main.temp;
+        let temperature = 1.8 * (kelvin - 273) + 32;
+        let F = Math.round(temperature);
+        let weather = parsedresults.weather[0].description;
+        let wind = `${parsedresults.wind.speed} mph`;
+        searchresults.innerHTML = `The temperature in ${city} is currently ${F}F. Weather condition is ${weather} and wind speed is ${wind}`
+    } catch (err) {
+        console.log(err);
+        let searchresults = document.querySelector('.search-results');
+        searchresults.innerHTML = '';
+        searchresults.innerHTML = `City not found. Please try again.`
+
+    }
 - Future improvements:
+
+The layout of my webpage was simple, but how I displayed my fetch api probably could've been a little prettier. Maybe added a 7 day forecast and some images to go along with it.
  
 ## Ruth Russell
 - Post-Project0 retrospectives:
