@@ -44,8 +44,8 @@
 
  
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
+- What I did: Quizzez, finished and submitted P0, gathered print material for the upcoming week, timesheet + outlook access.
+- What I'm going to do: P0 Presentation, Week 2 material
 - Blockers: 
  
 # 05/04/22
