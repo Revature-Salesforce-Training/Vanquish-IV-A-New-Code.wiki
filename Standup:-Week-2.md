@@ -26,17 +26,7 @@
 - What I did: 
 - What I'm going to do:  
 - Blockers: 
- 
-## Clarence Vaughn
-- What I did:
-- What I'm going to do:
-- Blockers:
- 
-## David O
-- What I did:
-- What I'm going to do:
-- Blockers:
- 
+
 ## Joshua Scilex
 - What I did:
 - What I'm going to do:
@@ -46,6 +36,12 @@
 - What I did:
 - What I'm going to do: 
 - Blockers: 
+
+## Ruth
+- What I did:
+- What I'm going to do: 
+- Blockers: 
+
  
 ## Yury Pushkarev
 - What I did:
@@ -59,22 +55,17 @@
 - What I'm going to do:  
 - Blockers: 
  
-## Clarence Vaughn
-- What I did:
-- What I'm going to do:
-- Blockers:
- 
-## David O
-- What I did:
-- What I'm going to do:
-- Blockers:
- 
 ## Joshua Scilex
 - What I did:
 - What I'm going to do:
 - Blockers: 
  
 ## Kory Iwahashi
+- What I did:
+- What I'm going to do: 
+- Blockers: 
+
+## Ruth
 - What I did:
 - What I'm going to do: 
 - Blockers: 
@@ -91,22 +82,17 @@
 - What I'm going to do:  
 - Blockers: 
  
-## Clarence Vaughn
-- What I did:
-- What I'm going to do:
-- Blockers:
- 
-## David O
-- What I did:
-- What I'm going to do:
-- Blockers:
- 
 ## Joshua Scilex
 - What I did:
 - What I'm going to do:
 - Blockers: 
  
 ## Kory Iwahashi
+- What I did:
+- What I'm going to do: 
+- Blockers: 
+
+## Ruth
 - What I did:
 - What I'm going to do: 
 - Blockers: 
@@ -123,16 +109,6 @@
 - What I'm going to do:  
 - Blockers: 
  
-## Clarence Vaughn
-- What I did:
-- What I'm going to do:
-- Blockers:
- 
-## David O
-- What I did:
-- What I'm going to do:
-- Blockers:
- 
 ## Joshua Scilex
 - What I did:
 - What I'm going to do:
@@ -143,9 +119,12 @@
 - What I'm going to do: 
 - Blockers: 
  
+## Ruth
+- What I did:
+- What I'm going to do: 
+- Blockers: 
+
 ## Yury Pushkarev
 - What I did:
 - What I'm going to do: 
 - Blockers: 
- 
-
