@@ -19,9 +19,25 @@
 - Future improvements:
  
 ## Joshua Scilex
-- Post-Project0 retrospectives:
+- Post-Project0 retrospectives: I learned a lot in this project! Getting some hands-on experience under my belt was super valuable. HTML and CSS was pretty straightforward, but most of my roadblocks definitely showed up when working on JS. Implementing the AI was its own challenge, and then working with variables and functions really tripped me up for a bit. Thank god for Google! Overcoming these issues as they came up has definitely made me more confident with these languages going forward.
+
 - Sample of code I am proud of:
-- Future improvements:
+> 
+    function checkGuess(){
+        const hueGuess = guessArray[0]
+        var guessAngle
+
+        var guessDifference = Math.abs(hueGuess - hueGoal)
+        if (guessDifference > 180){
+            guessAngle = Math.abs(guessDifference - 360)
+        } else {
+            guessAngle = guessDifference
+        }
+        var guessPercentage = Math.round(((100 - (guessAngle / 1.8)) + Number.EPSILON) * 100) / 100;
+        console.log(guessPercentage + '%')
+
+- Future improvements: In future projects, I definitely need to work on cleaning up the code a little, organizing everything a bit more logically and better documenting what it is I'm doing at certain points.
+
  
 ## Kory Iwahashi
 
