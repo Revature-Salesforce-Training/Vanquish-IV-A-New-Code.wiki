@@ -8,9 +8,8 @@ I learned a lot of coding practices that I will continue to use moving forward. 
 
 `let jokeBtn = document.querySelector('#jokeBtn')`
 
-`jokeBtn.addEventListener('click', makeJoke);```
-
-`async function makeJoke(){`
+`jokeBtn.addEventListener('click', makeJoke);``
+``async function makeJoke(){`
     `let category = document.querySelector('#search').value;`
     `let fetchdata = await fetch(`https://api.chucknorris.io/jokes/random?category=${category}`);`
     `let parsedFetchData = await fetchdata.json();`
