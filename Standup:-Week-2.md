@@ -60,9 +60,9 @@
 - Blockers: 
  
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Downloaded Dreamhouse App, practiced using Salesforce
+- What I'm going to do: Work on Data Modeling badge/Salesforce basics badge
+- Blockers: None
 
 ## Ruth Russell
 - What I did:
