@@ -65,9 +65,9 @@
 - Blockers: None
 
 ## Ruth Russell
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Reading over Salesforce: tasks, project1
+- What I'm going to do: Start an ERD draft, learn more about the index, and SOSL
+- Blockers: time management, needs improvement.
  
 ## Yury Pushkarev
 - What I did: P0 Presentation and Data modeling
