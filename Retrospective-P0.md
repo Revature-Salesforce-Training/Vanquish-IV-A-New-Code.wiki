@@ -1,11 +1,11 @@
-## Team Retrospective
-* Plans for improvement
-
-
 
 ## Carl Tullis
 - Post-Project0 retrospectives:
+
+I learned a lot of coding practices that I will continue to use moving forward. I need to prepare a script and put it in the notes of the PowerPoint to keep the rhythm and my place. I also need to practice it much more than I actually did. I need to know I have a team I can lean on when I don't understand the code in class. 
+
 - Sample of code I am proud of: 
+
 `let jokeBtn = document.querySelector('#jokeBtn')`
 `jokeBtn.addEventListener('click', makeJoke);```
 `async function makeJoke(){`
@@ -16,7 +16,10 @@
     `let searchResults = document.querySelector('#joke');`
     `searchResults.innerHTML = '';`
     `searchResults.innerHTML = parsedFetchData.value;}`
+
 - Future improvements:
+ 
+I will use my team to my advantage. Lean on them when I can to alleviate some of the stress of programming. I have to communicate more when I'm dealing with issues. 
  
 ## Joshua Scilex
 - Post-Project0 retrospectives: I learned a lot in this project! Getting some hands-on experience under my belt was super valuable. HTML and CSS was pretty straightforward, but most of my roadblocks definitely showed up when working on JS. Implementing the AI was its own challenge, and then working with variables and functions really tripped me up for a bit. Thank god for Google! Overcoming these issues as they came up has definitely made me more confident with these languages going forward.
