@@ -70,8 +70,8 @@
 - Blockers: 
  
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
+- What I did: P0 Presentation and Data modeling
+- What I'm going to do: Wednesday curriculum and begin work on ERD draft
 - Blockers: 
  
 # 05/05/22
