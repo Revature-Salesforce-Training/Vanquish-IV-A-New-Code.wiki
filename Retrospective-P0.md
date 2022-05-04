@@ -7,7 +7,9 @@ I learned a lot of coding practices that I will continue to use moving forward. 
 - Sample of code I am proud of: 
 
 `let jokeBtn = document.querySelector('#jokeBtn')`
+
 `jokeBtn.addEventListener('click', makeJoke);```
+
 `async function makeJoke(){`
     `let category = document.querySelector('#search').value;`
     `let fetchdata = await fetch(`https://api.chucknorris.io/jokes/random?category=${category}`);`
