@@ -55,8 +55,8 @@
 - Blockers: 
  
 ## Joshua Scilex
-- What I did:
-- What I'm going to do:
+- What I did: Studied Data Models, Worked on Trailheads, practiced in Salesforce playground
+- What I'm going to do: Continue working in Salesforce playground
 - Blockers: 
  
 ## Kory Iwahashi
