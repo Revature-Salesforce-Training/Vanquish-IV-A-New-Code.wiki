@@ -50,9 +50,9 @@
 # 05/04/22
  
 ## Carl Tullis
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
+- What I did: Do Trailhead practice learn the intro to Salesforce CRM, brainstorm ERD for project 1
+- What I'm going to do: Finish the first draft ERD model today, and continue Trailhead practice. Learn MOre about Salesforce CRM.
+- Blockers: Time Management
  
 ## Joshua Scilex
 - What I did: Studied Data Models, Worked on Trailheads, practiced in Salesforce playground
