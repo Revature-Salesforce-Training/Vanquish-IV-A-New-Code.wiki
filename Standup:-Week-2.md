@@ -92,9 +92,9 @@
 - Blockers: 
 
 ## Ruth Russell
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did:  Salesforce short/class assignment, also ERD
+- What I'm going to do: work on trailblazer, review short/class assignment and ERD
+- Blockers: some points of the short/class assignment, as for the user restriction security level.
  
 ## Yury Pushkarev
 - What I did: Lecture notes + spend some time thinking how to structure ERD (found a good youtube video to help me with it) 
