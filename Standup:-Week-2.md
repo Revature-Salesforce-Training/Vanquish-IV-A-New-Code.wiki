@@ -87,9 +87,9 @@
 - Blockers: 
  
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Finish Data Modeling Badge
+- What I'm going to do: Work on ERD, Lightning/Security Badges
+- Blockers: None
 
 ## Ruth Russell
 - What I did:  Salesforce short/class assignment, also ERD
