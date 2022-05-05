@@ -77,9 +77,9 @@
 # 05/05/22
  
 ## Carl Tullis
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
+- What I did: I got 10 trailhead badges. Learned about the Salesforce user interface in the lecture. 
+- What I'm going to do:  Finish the first draft of ERD for project 1. Do more trailhead practice. 
+- Blockers: Time Management. 
  
 ## Joshua Scilex
 - What I did:
