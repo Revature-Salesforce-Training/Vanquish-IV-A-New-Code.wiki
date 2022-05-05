@@ -47,7 +47,7 @@ I will use my team to my advantage. Lean on them when I can to alleviate some of
 
 - Post-Project0 retrospectives: 
 
-Overall felt pretty good about my project. The HTML and CSS I had no problem implementing as I've created a few of my own websites in the past. The javascript I needed a refresher for but wasn't too bad. The hardest challenge of the project was implementing the fetch api and asynchronous function. I have called data from a public API in the past, but through the use of Node JS and callback functions. Fetch api, promises, and async functions were new to me so it was a bit challenging, but I eventually figured it out. 
+Overall felt pretty good about my project. The HTML and CSS I had no problem implementing as I've created a few of my own websites in the past. The javascript I needed a refresher for wasn't too bad. The hardest challenge of the project was implementing the fetch API and asynchronous function. I have called data from a public API in the past but through the use of Node JS and callback functions. Fetch API, promises, and async functions were new to me so it was a bit challenging, but I eventually figured it out. 
 
 - Sample of code I am proud of: 
 
@@ -79,7 +79,7 @@ async function fetchResults (){
     }
 - Future improvements:
 
-The layout of my webpage was simple, but how I displayed my fetch api probably could've been a little prettier. Maybe added a 7 day forecast and some images to go along with it.
+The layout of my webpage was simple, but how I displayed my fetch API probably could've been a little prettier. Maybe added a 7-day forecast and some images to go along with it.
  
 ## Ruth Russell
 - Post-Project0 retrospectives:
@@ -100,15 +100,14 @@ The layout of my webpage was simple, but how I displayed my fetch api probably c
     box-shadow: inset 0 0 0 50px white;
 }
 
-- Future improvements: Increase complexity, interactivity and improve responsive web design.
+- Future improvements: Increase complexity, and interactivity and improve responsive web design.
 CSS: 
 Add media styling (increased font size when rescaling the page)
 Project previewed the way I wanted on all mobile devices except for Nexus (I would like to figure out why). 
-Better general understanding of how to manipulate html using css
+Better general understanding of how to manipulate HTML using CSS
 Javascript:
-	Find a way to implement If statement(s), add category selector.
+	Find a way to implement If statement(s), and add a category selector.
  
  ## Group:
-- Post-Project0 retrospectives:
-- Sample of code I am proud of:
-- Future improvements:
+- Post-Project0 retrospectives: SCRUM stand-up notes and the Kanban board helped everyone move forward more effectively in Project 0.
+- Future improvements: We must be aware that we can lean on our teammates to help us with a part of the project that we are having trouble making something work.
