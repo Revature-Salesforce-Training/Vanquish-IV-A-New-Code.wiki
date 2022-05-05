@@ -97,9 +97,14 @@
 - Blockers: 
  
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Lecture notes + spend some time thinking how to structure ERD (found a good youtube video to help me with it) 
+- What I'm going to do: Lecture notes + work on Trailbadges (Security superbadge)
+- Blockers: ERD and Time to practice/time for knowledge to sink in. 
+      Need more time with the playground, i can navigate the menu but i still do not understand why i am doing half of the staff. 
+      Struggling with ERD but i feel more comfortable than yesterday. 
+               i. Reviewed playground Schema to get a better understanding of relationships. 
+               ii. Video highlight of carrying over PK from one Object to another helped me better understand relationships.
+               iii. Data modeling Trailhead badge also helped to clarify when to use lookup / master-detail relationship.
  
 # 05/06/22
  
