@@ -82,8 +82,8 @@
 - Blockers: Time Management. 
  
 ## Joshua Scilex
-- What I did:
-- What I'm going to do:
+- What I did: Worked on Trailheads, practiced in Salesforce playground
+- What I'm going to do: Continue working in Salesforce playground, create ERD draft
 - Blockers: 
  
 ## Kory Iwahashi
