@@ -119,9 +119,9 @@
 - Blockers: 
  
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Started security TH badge, worked on ERD, created flashcards for security and access
+- What I'm going to do: Continue working on security badge
+- Blockers: Flashcards taking a lot of time
  
 ## Ruth Russell
 - What I did:
