@@ -93,35 +93,35 @@
 
 ## Ruth Russell
 - What I did:  Salesforce short/class assignment, also ERD
-- What I'm going to do: work on trailblazer, review short/class assignment and ERD
+- What I'm going to do: work on trailblazer, review short/class assignments and ERD
 - Blockers: some points of the short/class assignment, as for the user restriction security level.
  
 ## Yury Pushkarev
-- What I did: Lecture notes + spend some time thinking how to structure ERD (found a good youtube video to help me with it) 
-- What I'm going to do: Lecture notes + work on Trailbadges (Security superbadge)
+- What I did: Lecture notes + spend some time thinking about how to structure ERD (found a good youtube video to help me with it) 
+- What I'm going to do: Lecture notes + work on Trailbadges (Security super badge)
 - Blockers: ERD and Time to practice/time for knowledge to sink in. 
-      Need more time with the playground, i can navigate the menu but i still do not understand why i am doing half of the staff. 
-      Struggling with ERD but i feel more comfortable than yesterday. 
+      Need more time with the playground, I can navigate the menu but I still do not understand why I am doing half of the staff. 
+      Struggling with ERD but I feel more comfortable than yesterday. 
                i. Reviewed playground Schema to get a better understanding of relationships. 
-               ii. Video highlight of carrying over PK from one Object to another helped me better understand relationships.
+               ii. Video highlights of carrying over PK from one Object to another helped me better understand relationships.
                iii. Data modeling Trailhead badge also helped to clarify when to use lookup / master-detail relationship.
  
 # 05/06/22
  
 ## Carl Tullis
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
+- What I did: Finished ERD and worked on Security Super Badge on Trailblazer. Got a few badges.
+- What I'm going to do: Work on Security Super Badge and try to finish it today or tomorrow. Go over today's lecture material. 
+- Blockers: Time Management. I feel like I'm looking at a mountain of material to cover. 
  
 ## Joshua Scilex
-- What I did: Begun ERD, Worked on Security Superbadge
-- What I'm going to do: Finish ERD, Finish Superbadge
+- What I did: Begun ERD, Worked on Security Super badge
+- What I'm going to do: Finish ERD, Finish Super badge
 - Blockers: need to study ERD more
  
 ## Kory Iwahashi
 - What I did: Started security TH badge, worked on ERD, created flashcards for security and access
-- What I'm going to do: Continue working on security badge
-- Blockers: Flashcards taking a lot of time
+- What I'm going to do: Continue working on the security badge
+- Blockers: Flashcards take a lot of time
  
 ## Ruth Russell
 - What I did:
