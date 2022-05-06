@@ -124,9 +124,9 @@
 - Blockers: Flashcards take a lot of time
  
 ## Ruth Russell
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Work on ERD, trailblazer badges, and got  few of them
+- What I'm going to do: Working on trailblazer, and P1
+- Blockers: Some technical issues, as of to login into the Zoom.
 
 ## Yury Pushkarev
 - What I did: Trailhead + Security Lecture
