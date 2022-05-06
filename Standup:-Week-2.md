@@ -129,6 +129,6 @@
 - Blockers: 
 
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Trailhead + Security Lecture
+- What I'm going to do: Lecture notes + Begin preparing for quizzes
+- Blockers: I will need to spend time on data Model and ERD.
