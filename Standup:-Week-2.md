@@ -114,9 +114,9 @@
 - Blockers: 
  
 ## Joshua Scilex
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Begun ERD, Worked on Security Superbadge
+- What I'm going to do: Finish ERD, Finish Superbadge
+- Blockers: need to study ERD more
  
 ## Kory Iwahashi
 - What I did: Started security TH badge, worked on ERD, created flashcards for security and access
