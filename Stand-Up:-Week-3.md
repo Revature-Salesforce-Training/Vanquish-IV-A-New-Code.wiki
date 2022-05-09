@@ -16,12 +16,9 @@
 - Blockers: Just a lot to juggle
  
 ## Ruth Russell
--What I did: Study for quizzes, trailblazer activities
+-What I did: Study for quizzes, trailblazer activities, GitHub reading
 -What I'm going to do: Study for QC, certifications, Work on P1
--Blocker: none
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+-Blocker: some small difficulties on trailblazer activities.
 
 ## Yury Pushkarev
 - What I did: Read to prepare for Quizzes and QC
@@ -46,9 +43,10 @@
 - Blockers: 
 
 ## Ruth Russell
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+-What I did:  trailblazer activities, Work on P1
+-What I'm going to do: Study for QC, certifications, Work on P1
+-Blocker: none
+
 
  
 ## Yury Pushkarev
