@@ -1,14 +1,14 @@
 # 05/09/22
  
 ## Carl Tullis
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
+- What I did: Worked on Security Super Badge, studied for quizzes
+- What I'm going to do: finish Security Super Badge
+- Blockers: Had a very busy weekend preparing for a Mother's Day Celebration at my church. It cut into my study time greatly.  
  
 ## Joshua Scilex
 - What I did: Created ERD, worked on Security SuperBadge, studied for quizzes
 - What I'm going to do: Finish Security Superbadge, work on P1
-- Blockers: some difficulty with Security Superbadge
+- Blockers: some difficulty with Security Super badge
  
 ## Kory Iwahashi
 - What I did: Study for quizzes
