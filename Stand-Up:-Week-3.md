@@ -11,9 +11,9 @@
 - Blockers: 
  
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Study for quizzes
+- What I'm going to do: Study for QC, work on P1 and security super badge
+- Blockers: Just a lot to juggle
  
 ## Ruth Russell
 - What I did:
