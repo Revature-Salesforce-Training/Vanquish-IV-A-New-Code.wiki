@@ -16,6 +16,9 @@
 - Blockers: Just a lot to juggle
  
 ## Ruth Russell
+-What I did: Study for quizzes, trailblazer activities
+-What I'm going to do: Study for QC, certifications, Work on P1
+-Blocker: none
 - What I did:
 - What I'm going to do: 
 - Blockers: 
