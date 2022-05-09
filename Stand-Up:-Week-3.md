@@ -21,9 +21,9 @@
 - Blockers: 
 
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Read to prepare for Quizzes and QC
+- What I'm going to do: Quizzes and Video response + work on the P1
+- Blockers: Time constraint
  
 # 05/10/22
  
