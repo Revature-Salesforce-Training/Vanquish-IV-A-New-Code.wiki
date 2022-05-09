@@ -6,9 +6,9 @@
 - Blockers: 
  
 ## Joshua Scilex
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Created ERD, worked on Security SuperBadge, studied for quizzes
+- What I'm going to do: Finish Security Superbadge, work on P1
+- Blockers: some difficulty with Security Superbadge
  
 ## Kory Iwahashi
 - What I did: Study for quizzes
