@@ -28,9 +28,9 @@
 # 05/10/22
  
 ## Carl Tullis
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
+- What I did: working on super badge and prepared for QC
+- What I'm going to do: Finish security badge and prepare for QC
+- Blockers: Trailhead wasn't working properly and i had some issues
 
 ## Joshua Scilex
 - What I did: Completed Security SUperbadge, studied FoF Admin Certification materials
