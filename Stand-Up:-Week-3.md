@@ -33,8 +33,8 @@
 - Blockers: 
 
 ## Joshua Scilex
-- What I did:
-- What I'm going to do:
+- What I did: Completed Security SUperbadge, studied FoF Admin Certification materials
+- What I'm going to do: study for QC, get more trailhead badges
 - Blockers: 
  
 ## Kory Iwahashi
