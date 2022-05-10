@@ -70,9 +70,9 @@
 - Blockers: 
 
 ## Ruth Russell
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: trailblazer-security, data modeling, project1-structure -phase
+- What I'm going to do: study for QCA, project1, trailblazer
+- Blockers: some problems with setups playground, the system did not work perfectly.
  
 ## Yury Pushkarev
 - What I did:
