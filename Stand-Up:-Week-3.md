@@ -38,9 +38,9 @@
 - Blockers: 
  
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Studied for QC
+- What I'm going to do: Finish Security badge, work on P1
+- Blockers: None
 
 ## Ruth Russell
 -What I did:  trailblazer activities, Work on P1
