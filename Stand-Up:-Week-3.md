@@ -47,11 +47,9 @@
 -What I'm going to do: Study for QC, certifications, Work on P1
 -Blocker: none
 
-
- 
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
+- What I did: Quiz | Video-assessment | Worked on badges
+- What I'm going to do: Lecture Notes + QC
 - Blockers: 
  
 # 05/11/22
