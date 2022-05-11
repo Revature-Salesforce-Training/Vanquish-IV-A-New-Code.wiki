@@ -60,8 +60,8 @@
 - Blockers: 
  
 ## Joshua Scilex
-- What I did:
-- What I'm going to do:
+- What I did: Studied for QC, worked on Admin trailhead module
+- What I'm going to do: QC, continue trailhead, study FoF certification materials
 - Blockers: 
  
 ## Kory Iwahashi
