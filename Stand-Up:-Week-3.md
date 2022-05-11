@@ -75,9 +75,9 @@
 - Blockers: some problems with setups playground, the system did not work perfectly.
  
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: QC Preparations, Lecture notes
+- What I'm going to do: QC, Lecture notes, Work on Security Superbadge
+- Blockers: Time and Covid
  
 # 05/12/22
  
