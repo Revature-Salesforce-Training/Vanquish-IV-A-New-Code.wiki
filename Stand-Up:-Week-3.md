@@ -65,9 +65,9 @@
 - Blockers: 
  
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Studied for QC, Work on security badge
+- What I'm going to do: Prepare for QC with group members
+- Blockers: Couldn't complete security badge, couldn't get pass Single Sign On
 
 ## Ruth Russell
 - What I did: trailblazer-security, data modeling, project1-structure -phase
