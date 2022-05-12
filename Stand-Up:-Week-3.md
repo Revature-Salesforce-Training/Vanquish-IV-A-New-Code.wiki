@@ -87,8 +87,8 @@
 - Blockers: 
  
 ## Joshua Scilex
-- What I did:
-- What I'm going to do:
+- What I did: QC, worked on trailhead
+- What I'm going to do: finish Admin trailhead, take FoF practice test
 - Blockers: 
  
 ## Kory Iwahashi
