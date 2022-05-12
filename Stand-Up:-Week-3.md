@@ -76,18 +76,18 @@
  
 ## Yury Pushkarev
 - What I did: QC Preparations, Lecture notes
-- What I'm going to do: QC, Lecture notes, Work on Security Superbadge
+- What I'm going to do: QC, Lecture notes, Work on the Security Super badge
 - Blockers: Time and Covid
  
 # 05/12/22
  
 ## Carl Tullis
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
+- What I did: work on security super badge 
+- What I'm going to do: Finish the QC aND SUPER SECURITY BADGE. 
+- Blockers: had some personal family stuff get in the way of my studies yesterday. 
  
 ## Joshua Scilex
-- What I did: QC, worked on trailhead
+- What I did: QC, worked on the trailhead
 - What I'm going to do: finish Admin trailhead, take FoF practice test
 - Blockers: 
  
