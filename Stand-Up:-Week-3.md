@@ -102,8 +102,8 @@
 - Blockers: 
  
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
+- What I did: QC, Lecture + Trailhead
+- What I'm going to do: Lecture + Project1
 - Blockers: 
  
 # 05/13/22
