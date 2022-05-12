@@ -92,9 +92,9 @@
 - Blockers: 
  
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: QC, Worked on P1/Trailhead
+- What I'm going to do: Finish Security Badge (if playground will work), P1
+- Blockers: Couldn't create a new playground to complete security badge, kept crashing
 
 ## Ruth Russell
 - What I did:
