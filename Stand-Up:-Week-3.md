@@ -97,9 +97,9 @@
 - Blockers: Couldn't create a new playground to complete security badge, kept crashing
 
 ## Ruth Russell
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Trailhead, P1
+- What I'm going to do: Trailhead, P1
+- Blockers: small technical problems.
  
 ## Yury Pushkarev
 - What I did: QC, Lecture + Trailhead
