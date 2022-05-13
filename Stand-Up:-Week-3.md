@@ -124,9 +124,10 @@
 - Blockers: Trailhead still won't generate new playground
  
 ## Ruth Russell
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Work on P1, a study for prep-exams
+- What I'm going to do: Continue P1, work in prep-exams
+- Blockers: some activities, such as pre-exams data overloaded, focus on time
+management. 
 
 ## Yury Pushkarev
 - What I did:
