@@ -114,8 +114,8 @@
 - Blockers: Time Management with all the material trying to catch up on time lost on Wednesday. 
  
 ## Joshua Scilex
-- What I did:
-- What I'm going to do:
+- What I did: Finish Admin trail, Studied FoF materials
+- What I'm going to do: Continue studying FoF, take practice test, work on P1
 - Blockers: 
  
 ## Kory Iwahashi
