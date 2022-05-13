@@ -130,6 +130,6 @@
 management. 
 
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
+- What I did: Lecture notes, prepare for Cert.
+- What I'm going to do: Take Practice exam 1, Mock QC session, prepare for Cert and work on P1.
 - Blockers: 
