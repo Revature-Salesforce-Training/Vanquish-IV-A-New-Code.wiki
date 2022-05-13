@@ -109,9 +109,9 @@
 # 05/13/22
  
 ## Carl Tullis
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
+- What I did: Work on FOF study guide and practice tests. 
+- What I'm going to do:  Do the practice test and study for the cert exam. 
+- Blockers: Time Management with all the material trying to catch up on time lost on Wednesday. 
  
 ## Joshua Scilex
 - What I did:
