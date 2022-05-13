@@ -119,9 +119,9 @@
 - Blockers: 
  
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Work on P1
+- What I'm going to do: Continue work on P1, take practice exam
+- Blockers: Trailhead still won't generate new playground
  
 ## Ruth Russell
 - What I did:
