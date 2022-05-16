@@ -1,9 +1,9 @@
 # 05/16/22
  
 ## Carl Tullis
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
+- What I did: Study the notes for the quizzes, QC and the certification test 
+- What I'm going to do:  I'm going to work on project P1 and study for QC and certification test
+- Blockers: NO time to do everything my weekend was super busy with family responsibilities. 
  
 ## Joshua Scilex
 - What I did:
