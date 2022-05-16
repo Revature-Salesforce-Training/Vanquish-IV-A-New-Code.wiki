@@ -21,9 +21,9 @@
 - Blockers: 
 
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Practice test 1, Project, reviewed lecture notes
+- What I'm going to do: Work on the project and prepare for Certification
+- Blockers: Recovering from cold. 
  
 # 05/17/22
  
