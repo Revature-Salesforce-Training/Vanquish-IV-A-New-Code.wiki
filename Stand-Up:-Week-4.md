@@ -6,9 +6,9 @@
 - Blockers: NO time to do everything my weekend was super busy with family responsibilities. 
  
 ## Joshua Scilex
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Studied for Quizzes and Adm Cert, worked on P1
+- What I'm going to do: Finish P1, continue Adm Cert Study
+- Blockers: limited time
  
 ## Kory Iwahashi
 - What I did: Study for Quizzes, work on P1
