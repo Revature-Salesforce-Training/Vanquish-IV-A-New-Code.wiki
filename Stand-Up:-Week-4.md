@@ -16,9 +16,10 @@
 - Blockers: Busy weekend made it hard to find time to study
  
 ## Ruth Russell
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+
+- What I did: Study for Quiz, work on P1, reading over notes
+- What I'm going to do: Study for QC, work on P1, read notes
+- Blockers: Short time for preparer for all the activities.
 
 ## Yury Pushkarev
 - What I did: Practice test 1, Project, reviewed lecture notes
