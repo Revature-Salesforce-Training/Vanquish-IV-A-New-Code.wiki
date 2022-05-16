@@ -11,9 +11,9 @@
 - Blockers: 
  
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Study for Quizzes, work on P1
+- What I'm going to do: Study for QC, work on P1, do another practice cert
+- Blockers: Busy weekend made it hard to find time to study
  
 ## Ruth Russell
 - What I did:
