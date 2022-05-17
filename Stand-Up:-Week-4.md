@@ -29,9 +29,9 @@
 # 05/17/22
  
 ## Carl Tullis
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
+- What I did: studied for the certification exam and tried to prepare for QC.
+- What I'm going to do:  finish P1 and study for the ADM certification exam.
+- Blockers: no time 
 
 ## Joshua Scilex
 - What I did: worked on P1, studied for QC
