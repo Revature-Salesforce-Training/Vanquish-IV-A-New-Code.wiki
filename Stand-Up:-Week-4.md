@@ -50,8 +50,8 @@
 
  
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
+- What I did:P1, Quiz
+- What I'm going to do: QC, P1. Prepare for the certification 
 - Blockers: 
  
 # 05/18/22
