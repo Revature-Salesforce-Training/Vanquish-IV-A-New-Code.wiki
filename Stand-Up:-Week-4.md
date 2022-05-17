@@ -39,9 +39,9 @@
 - Blockers: time
  
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Worked on P1, studied for QC
+- What I'm going to do: Finish P1, study for adm cert
+- Blockers: None
 
 ## Ruth Russell
 - What I did:
