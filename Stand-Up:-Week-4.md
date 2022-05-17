@@ -43,12 +43,6 @@
 - What I'm going to do: Finish P1, study for adm cert
 - Blockers: None
 
-## Ruth Russell
-- What I did:
-- What I'm going to do: 
-- Blockers: 
-
- 
 ## Yury Pushkarev
 - What I did:P1, Quiz
 - What I'm going to do: QC, P1. Prepare for the certification 
@@ -67,11 +61,6 @@
 - Blockers: 
  
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers: 
-
-## Ruth Russell
 - What I did:
 - What I'm going to do: 
 - Blockers: 
@@ -97,11 +86,6 @@
 - What I did:
 - What I'm going to do: 
 - Blockers: 
-
-## Ruth Russell
-- What I did:
-- What I'm going to do: 
-- Blockers: 
  
 ## Yury Pushkarev
 - What I did:
@@ -124,11 +108,7 @@
 - What I did:
 - What I'm going to do: 
 - Blockers: 
- 
-## Ruth Russell
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+
 
 ## Yury Pushkarev
 - What I did:
