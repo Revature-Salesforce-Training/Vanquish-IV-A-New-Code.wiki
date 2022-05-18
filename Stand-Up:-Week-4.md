@@ -66,8 +66,8 @@
 - Blockers: 
  
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
+- What I did: Project, QC
+- What I'm going to do: Project Presentation, Certification prep
 - Blockers: 
  
 # 05/19/22
