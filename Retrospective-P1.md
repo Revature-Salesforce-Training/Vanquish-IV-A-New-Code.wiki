@@ -1,7 +1,7 @@
 ## Carl Tullis
-Thoughts on the Project overall:
+Thoughts on the Project overall: Overall I underestimated the project I definitely should have put more time into it and asked for help more often when I was stuck instead of relying on Google.
 
-How would you would improve for next time:
+How would you would improve for next time: Lean on my teammates and classmates more effectively. There is a difference between wisdom and knowledge and I need to use wisdom more. 
 
 ## Kory Iwahashi
 Thoughts on the Project overall:
