@@ -51,9 +51,9 @@
 # 05/18/22
  
 ## Carl Tullis
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
+- What I did: did Project P1
+- What I'm going to do: Study for the cert exam
+- Blockers: flows didn't want to work and don't have time for anything. 
  
 ## Joshua Scilex
 - What I did: P1, studied for Cert
