@@ -61,9 +61,9 @@
 - Blockers: uncooperative Flows, getting hung up on Business aspects of salesforce
  
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Project 
+- What I'm going to do: Try to study
+- Blockers: Did not sleep...
  
 ## Yury Pushkarev
 - What I did: Project, QC
