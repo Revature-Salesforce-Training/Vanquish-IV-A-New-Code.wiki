@@ -56,9 +56,9 @@
 - Blockers: 
  
 ## Joshua Scilex
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: P1, studied for Cert
+- What I'm going to do: Present P1, continue preparing for cert
+- Blockers: uncooperative Flows, getting hung up on Business aspects of salesforce
  
 ## Kory Iwahashi
 - What I did:
