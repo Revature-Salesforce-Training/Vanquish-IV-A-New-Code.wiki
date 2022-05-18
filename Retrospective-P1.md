@@ -14,9 +14,10 @@ Thoughts on the Project overall:
 How would you would improve for next time:
 
 ## Joshua Scilex 
-Thoughts on the Project overall:
+Thoughts on the Project overall: It was a huge learning experience, and I definitely feel more confident with Salesforce having come out the other side of this project. Some aspects were easier than I expected, and many were much more time-intensive than I budgeted for. Overall I'm proud of what I accomplished, but I could for sure do so much more with extra time.
 
-How would you would improve for next time:
+How would you would improve for next time: One of my biggest issues was getting caught up on details, so next time I will at least do a base level of everything before diving in to the minutiae. Just in general, accomplishing the broad strokes first would also help with time management, and getting a good idea of how long each section will take.
+
 
 ## Group
 Thoughts on the Project for everyone:
