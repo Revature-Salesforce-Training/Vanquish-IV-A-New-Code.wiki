@@ -78,9 +78,9 @@
 - Blockers: time management
  
 ## Joshua Scilex
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: P1, Adm Cert prep
+- What I'm going to do: lay foundation for P2, continue prepping for cert
+- Blockers: /
  
 ## Kory Iwahashi
 - What I did: Study for cert exam
