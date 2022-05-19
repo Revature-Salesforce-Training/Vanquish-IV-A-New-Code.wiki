@@ -88,8 +88,8 @@
 - Blockers: 
  
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
+- What I did: Test Prep, P1 Presentation
+- What I'm going to do: Preparing for the certification
 - Blockers: 
  
 # 05/20/22
