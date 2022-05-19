@@ -73,9 +73,9 @@
 # 05/19/22
  
 ## Carl Tullis
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
+- What I did: P1 presentation and cert exam practice tests.
+- What I'm going to do: study for certification exam, brainstorm P2 project
+- Blockers: time management
  
 ## Joshua Scilex
 - What I did:
