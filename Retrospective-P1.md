@@ -9,9 +9,9 @@ Thoughts on the Project overall: Honestly I overestimated how long some of the r
 How would you would improve for next time: Spend more time working on weekend, manage time better
 
 ## Yury Pushkarev
-Thoughts on the Project overall:
+Thoughts on the Project overall: Spent too much time on ERD and thinking about data modeling. While looking easy at first, project tasks were more difficult than i anticipated. 
 
-How would you would improve for next time:
+How would you would improve for next time: Spend additional time on the presentation. Reach out for direction and guidance sooner.
 
 ## Joshua Scilex 
 Thoughts on the Project overall: It was a huge learning experience, and I definitely feel more confident with Salesforce having come out the other side of this project. Some aspects were easier than I expected, and many were much more time-intensive than I budgeted for. Overall I'm proud of what I accomplished, but I could for sure do so much more with extra time.
