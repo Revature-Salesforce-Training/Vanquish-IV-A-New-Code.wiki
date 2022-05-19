@@ -83,9 +83,9 @@
 - Blockers: 
  
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Study for cert exam
+- What I'm going to do: study/set up p2
+- Blockers: None
  
 ## Yury Pushkarev
 - What I did: Test Prep, P1 Presentation
