@@ -100,8 +100,8 @@
 - Blockers: no time and nerves are getting to me. 
  
 ## Joshua Scilex
-- What I did:
-- What I'm going to do:
+- What I did: begin P2, cert prep
+- What I'm going to do: cert prep
 - Blockers: 
  
 ## Kory Iwahashi
