@@ -95,9 +95,9 @@
 # 05/20/22
  
 ## Carl Tullis
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
+- What I did: Study for the certification exam, and start P2 project
+- What I'm going to do: Study for the Certification exam I have tomorrow.
+- Blockers: no time and nerves are getting to me. 
  
 ## Joshua Scilex
 - What I did:
