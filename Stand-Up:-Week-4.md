@@ -105,9 +105,9 @@
 - Blockers: 
  
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Start P2 and study for cert exam
+- What I'm going to do: Study for cert exam
+- Blockers: None
 
 
 ## Yury Pushkarev
