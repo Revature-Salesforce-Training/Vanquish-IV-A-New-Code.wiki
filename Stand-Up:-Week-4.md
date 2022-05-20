@@ -111,6 +111,6 @@
 
 
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
+- What I did: Admin cert prep and Worked on Project 2.
+- What I'm going to do: Admin certification test
 - Blockers: 
