@@ -6,9 +6,9 @@
 - Blockers: 
  
 ## Joshua Scilex
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Cert Exam
+- What I'm going to do: Start programmatic trailheads, chip away at P2
+- Blockers: Cert Exam Hard 😭 
  
 ## Kory Iwahashi
 - What I did: Take the Cert exam
