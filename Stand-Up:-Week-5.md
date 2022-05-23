@@ -16,8 +16,8 @@
 - Blockers: 
 
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
+- What I did: Took the test
+- What I'm going to do: Start of Programmatic knowledge
 - Blockers: 
  
 # 05/24/22
