@@ -1,0 +1,109 @@
+# 05/23/22
+ 
+## Carl Tullis
+- What I did: 
+- What I'm going to do:  
+- Blockers: 
+ 
+## Joshua Scilex
+- What I did:
+- What I'm going to do:
+- Blockers: 
+ 
+## Kory Iwahashi
+- What I did:
+- What I'm going to do: 
+- Blockers: 
+
+## Yury Pushkarev
+- What I did:
+- What I'm going to do: 
+- Blockers: 
+ 
+# 05/24/22
+ 
+## Carl Tullis
+- What I did: 
+- What I'm going to do:  
+- Blockers: 
+
+## Joshua Scilex
+- What I did:
+- What I'm going to do:
+- Blockers: 
+ 
+## Kory Iwahashi
+- What I did:
+- What I'm going to do: 
+- Blockers: 
+ 
+## Yury Pushkarev
+- What I did:
+- What I'm going to do: 
+- Blockers: 
+ 
+# 05/25/22
+ 
+## Carl Tullis
+- What I did: 
+- What I'm going to do:  
+- Blockers: 
+ 
+## Joshua Scilex
+- What I did:
+- What I'm going to do:
+- Blockers: 
+ 
+## Kory Iwahashi
+- What I did:
+- What I'm going to do: 
+- Blockers: 
+ 
+## Yury Pushkarev
+- What I did:
+- What I'm going to do: 
+- Blockers: 
+ 
+# 05/26/22
+ 
+## Carl Tullis
+- What I did: 
+- What I'm going to do:  
+- Blockers: 
+ 
+## Joshua Scilex
+- What I did:
+- What I'm going to do:
+- Blockers: 
+ 
+## Kory Iwahashi
+- What I did:
+- What I'm going to do: 
+- Blockers: 
+
+## Yury Pushkarev
+- What I did:
+- What I'm going to do: 
+- Blockers: 
+ 
+# 05/27/22
+ 
+## Carl Tullis
+- What I did: 
+- What I'm going to do:  
+- Blockers: 
+ 
+## Joshua Scilex
+- What I did:
+- What I'm going to do:
+- Blockers: 
+ 
+## Kory Iwahashi
+- What I did:
+- What I'm going to do: 
+- Blockers: 
+ 
+## Yury Pushkarev
+- What I did:
+- What I'm going to do: 
+- Blockers: 
