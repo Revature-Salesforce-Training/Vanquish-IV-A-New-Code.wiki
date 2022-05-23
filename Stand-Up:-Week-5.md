@@ -11,9 +11,9 @@
 - Blockers: 
  
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Take the Cert exam
+- What I'm going to do: Learn new material, study
+- Blockers: None
 
 ## Yury Pushkarev
 - What I did: Took the test
