@@ -38,8 +38,8 @@
 - Blockers: 
  
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
+- What I did: Intro to Apex and intro to SFDX
+- What I'm going to do: More Apex content
 - Blockers: 
  
 # 05/25/22
