@@ -28,8 +28,8 @@
 - Blockers: 
 
 ## Joshua Scilex
-- What I did:
-- What I'm going to do:
+- What I did: Trailhead, notes
+- What I'm going to do: more Trailhead, more notes
 - Blockers: 
  
 ## Kory Iwahashi
