@@ -33,9 +33,9 @@
 - Blockers: 
  
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Trailhead, study new material
+- What I'm going to do: More trailhead, study
+- Blockers: None
  
 ## Yury Pushkarev
 - What I did: Intro to Apex and intro to SFDX
