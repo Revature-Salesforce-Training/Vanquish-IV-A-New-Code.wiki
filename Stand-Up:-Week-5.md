@@ -23,9 +23,9 @@
 # 05/24/22
  
 ## Carl Tullis
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
+- What I did: Family trouble I had to take care of.
+- What I'm going to do:  trailheads and study apex
+- Blockers: time
 
 ## Joshua Scilex
 - What I did: Trailhead, notes
