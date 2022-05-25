@@ -60,8 +60,8 @@
 - Blockers: 
  
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
+- What I did: Intros to SOQL, SOSL. Challenges. Study for Admin cert
+- What I'm going to do: Profile orientation, Lecture notes
 - Blockers: 
  
 # 05/26/22
