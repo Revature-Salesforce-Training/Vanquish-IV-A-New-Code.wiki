@@ -55,9 +55,9 @@
 - Blockers: 
  
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Trailhead
+- What I'm going to do: More trailhead, some P2 requirements?
+- Blockers: None
  
 ## Yury Pushkarev
 - What I did: Intros to SOQL, SOSL. Challenges. Study for Admin cert
