@@ -45,9 +45,9 @@
 # 05/25/22
  
 ## Carl Tullis
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
+- What I did: Trailheads 
+- What I'm going to do: more trailheads 
+- Blockers: time
  
 ## Joshua Scilex
 - What I did: Trailhead, notes
