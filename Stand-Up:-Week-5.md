@@ -82,8 +82,8 @@
 - Blockers: 
 
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
+- What I did: Lecture notes
+- What I'm going to do: Lecture notes
 - Blockers: 
  
 # 05/27/22
