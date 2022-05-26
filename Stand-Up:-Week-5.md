@@ -77,9 +77,9 @@
 - Blockers: 
  
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Trailhead Badges
+- What I'm going to do: More Trailhead, Work on P2
+- Blockers: None
 
 ## Yury Pushkarev
 - What I did: Lecture notes
