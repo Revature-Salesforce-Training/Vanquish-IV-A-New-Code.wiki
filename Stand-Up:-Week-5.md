@@ -67,9 +67,9 @@
 # 05/26/22
  
 ## Carl Tullis
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
+- What I did: Trailheads and reading notes
+- What I'm going to do: more trailheads and more learning about Apex
+- Blockers: time
  
 ## Joshua Scilex
 - What I did: Trailhead badges, notes
