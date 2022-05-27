@@ -91,9 +91,9 @@
 # 05/27/22
  
 ## Alex Griggs
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
+- What I did: Recovered from an illness
+- What I'm going to do: Check out yesterday and today's content, study for the next cert exam
+- Blockers: Stomach is still a little upset
 
 ## Carl Tullis
 - What I did: 
