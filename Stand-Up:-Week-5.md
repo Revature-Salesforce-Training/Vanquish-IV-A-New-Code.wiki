@@ -104,6 +104,6 @@
 - Blockers: 
  
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
+- What I did: Lecture Notes | Admin prep
+- What I'm going to do: Lecture Notes | Admin prep
 - Blockers: 
