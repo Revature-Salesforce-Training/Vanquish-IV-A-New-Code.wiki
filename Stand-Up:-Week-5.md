@@ -106,9 +106,9 @@
 - Blockers: 
  
 ## Kathryn Olsen
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Study Apex, Udemy quiz
+- What I'm going to do: Study new material, Study for Admin Cert
+- Blockers: A lot of studying and information
 
 ## Kory Iwahashi
 - What I did: Trailhead
