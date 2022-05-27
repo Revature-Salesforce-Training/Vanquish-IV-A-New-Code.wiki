@@ -111,9 +111,9 @@
 - Blockers: 
 
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Trailhead
+- What I'm going to do: Trailhead, study lecture notes, work on P2
+- Blockers: None
  
 ## Nate Kappler
 - What I did:
