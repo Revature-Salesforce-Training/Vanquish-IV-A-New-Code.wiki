@@ -96,9 +96,9 @@
 - Blockers: Stomach is still a little upset
 
 ## Carl Tullis
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
+- What I did: Trailhead and reading notes
+- What I'm going to do: Apex notes and trail heads
+- Blockers: time
  
 ## Joshua Scilex
 - What I did:
