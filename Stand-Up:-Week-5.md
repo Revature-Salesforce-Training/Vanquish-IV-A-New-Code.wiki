@@ -88,6 +88,13 @@
  
 # 05/27/22
  
+# 05/27/22
+ 
+## Alex Griggs
+- What I did: 
+- What I'm going to do:  
+- Blockers: 
+
 ## Carl Tullis
 - What I did: 
 - What I'm going to do:  
@@ -98,12 +105,22 @@
 - What I'm going to do:
 - Blockers: 
  
+## Kathryn Olsen
+- What I did:
+- What I'm going to do:
+- Blockers: 
+
 ## Kory Iwahashi
 - What I did:
 - What I'm going to do: 
 - Blockers: 
  
+## Nate Kappler
+- What I did:
+- What I'm going to do:
+- Blockers: 
+
 ## Yury Pushkarev
-- What I did: Lecture Notes | Admin prep
-- What I'm going to do: Lecture Notes | Admin prep
+- What I did: Lecture Notes | Admin prep 
+- What I'm going to do: Lecture Notes | Admin prep (Retake on Sunday 05/29 @15:45)
 - Blockers: 
