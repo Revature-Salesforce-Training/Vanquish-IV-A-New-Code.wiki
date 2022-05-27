@@ -91,14 +91,14 @@
 # 05/27/22
  
 ## Alex Griggs
-- What I did: Recovered from an illness, I'm mostly fine now
-- What I'm going to do: Study for the next cert attempt, check out yesterday and today's content
-- Blockers: Stomach is still just a little upset
+- What I did: 
+- What I'm going to do:  
+- Blockers: 
 
 ## Carl Tullis
-- What I did: Trailhead badges
-- What I'm going to do: apex notes and trail head 
-- Blockers: time
+- What I did: 
+- What I'm going to do:  
+- Blockers: 
  
 ## Joshua Scilex
 - What I did:
@@ -116,9 +116,9 @@
 - Blockers: None
  
 ## Nate Kappler
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Learning Triggers and Apex
+- What I'm going to do: Continue looking over content
+- Blockers: None
 
 ## Yury Pushkarev
 - What I did: Lecture Notes | Admin prep 
