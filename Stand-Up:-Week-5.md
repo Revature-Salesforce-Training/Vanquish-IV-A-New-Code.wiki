@@ -101,8 +101,8 @@
 - Blockers: time
  
 ## Joshua Scilex
-- What I did:
-- What I'm going to do:
+- What I did: Apex notes, Trailheads
+- What I'm going to do: Trailheads, study for Admin Cert
 - Blockers: 
  
 ## Kathryn Olsen
