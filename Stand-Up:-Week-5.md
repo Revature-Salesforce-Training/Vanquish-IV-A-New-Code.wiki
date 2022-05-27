@@ -96,9 +96,9 @@
 - Blockers: 
 
 ## Carl Tullis
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
+- What I did: Trailhead badges
+- What I'm going to do: apex notes and trail head 
+- Blockers: time
  
 ## Joshua Scilex
 - What I did:
