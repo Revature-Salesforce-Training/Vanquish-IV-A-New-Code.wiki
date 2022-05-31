@@ -4,7 +4,7 @@
 # 05/31/22
  
 ## Alex Griggs
-- What I did: Prepared for the cert exam
+- What I did: Prepared for the cert exam, passed the exam on sunday
 - What I'm going to do: P2, QC, quizzes
 - Blockers: None
 
