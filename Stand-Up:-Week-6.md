@@ -24,9 +24,9 @@
 - Blockers: A lot to study
 
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Worked on P2, Studied for cert exam
+- What I'm going to do: Study more, work more on P2, Trailhead
+- Blockers: Very busy weekend
  
 ## Nate Kappler
 - What I did: Studied new info
