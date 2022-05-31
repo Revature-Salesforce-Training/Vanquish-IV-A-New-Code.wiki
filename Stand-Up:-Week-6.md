@@ -19,9 +19,9 @@
 - Blockers: 
  
 ## Kathryn Olsen
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Lecture Notes, Project
+- What I'm going to do: QC, Quizes, Lecture Notes, P2
+- Blockers: A lot to study
 
 ## Kory Iwahashi
 - What I did:
