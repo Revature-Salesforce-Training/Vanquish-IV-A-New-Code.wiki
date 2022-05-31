@@ -34,8 +34,8 @@
 - Blockers: 
 
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
+- What I did: Retook the admin test | Lecture notes | Project
+- What I'm going to do: Quizzez | Lecture Notes | Project
 - Blockers:
  
 # 06/01/22
