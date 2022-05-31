@@ -9,9 +9,9 @@
 - Blockers: None
  
 ## Joshua Scilex
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Notes, Trailhead
+- What I'm going to do: Quizzes, P2
+- Blockers: Busy
  
 ## Kathryn Olsen
 - What I did: Lecture Notes, Project
