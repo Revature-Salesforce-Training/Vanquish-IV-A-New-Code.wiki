@@ -7,11 +7,6 @@
 - What I did: Prepared for the cert exam, passed the exam on sunday
 - What I'm going to do: P2, QC, quizzes
 - Blockers: None
-
-## Carl Tullis
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
  
 ## Joshua Scilex
 - What I did:
