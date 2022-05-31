@@ -29,9 +29,9 @@
 - Blockers: 
  
 ## Nate Kappler
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Studied new info
+- What I'm going to do: P2 work, Quizzes, QC
+- Blockers: None
 
 ## Yury Pushkarev
 - What I did: Retook the admin test | Lecture notes | Project
