@@ -46,8 +46,8 @@
 - Blockers: 
  
 ## Joshua Scilex
-- What I did:
-- What I'm going to do:
+- What I did: Study notes, work on P2
+- What I'm going to do: continue work on P2
 - Blockers: 
  
 ## Kathryn Olsen
