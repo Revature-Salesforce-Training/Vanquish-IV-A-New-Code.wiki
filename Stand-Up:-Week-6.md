@@ -51,9 +51,9 @@
 - Blockers: 
  
 ## Kathryn Olsen
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: QC, Quizes, Self Assessment
+- What I'm going to do: Study for Admin Exam, Study new Material, P2
+- Blockers: Still have Admin Exam
 
 ## Kory Iwahashi
 - What I did:
