@@ -36,9 +36,9 @@
 # 06/01/22
  
 ## Alex Griggs
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
+- What I did: Made an approval process for Opportunity discounts
+- What I'm going to do: Make an apex trigger
+- Blockers: None known
 
 ## Carl Tullis
 - What I did: 
