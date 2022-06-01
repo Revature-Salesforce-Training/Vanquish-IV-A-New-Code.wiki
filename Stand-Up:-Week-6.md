@@ -56,9 +56,9 @@
 - Blockers: Still have Admin Exam
 
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Worked on P2
+- What I'm going to do: Study for cert exam, more P2 work
+- Blockers: none
  
 ## Nate Kappler
 - What I did:
