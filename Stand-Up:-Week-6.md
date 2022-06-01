@@ -66,9 +66,9 @@
 - Blockers: 
 
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
-- Blockers:
+- What I did: Quizzes, QC, Self-Assessment
+- What I'm going to do: Lecture notes
+- Blockers: Apex Syntax - created my first trigger last night but syntax is still a VERY weak point of mine. 
  
 # 06/02/22
  
