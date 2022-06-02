@@ -77,16 +77,6 @@
 - What I'm going to do:  
 - Blockers: 
 
-## Carl Tullis
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
- 
-## Joshua Scilex
-- What I did:
-- What I'm going to do:
-- Blockers: 
- 
 ## Kathryn Olsen
 - What I did:
 - What I'm going to do:
@@ -103,8 +93,8 @@
 - Blockers: 
 
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
+- What I did: Lecture notes, practiced Apex integration
+- What I'm going to do: Lecture notes
 - Blockers: 
 
 # 06/03/22
@@ -114,16 +104,6 @@
 - What I'm going to do:  
 - Blockers: 
 
-## Carl Tullis
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
- 
-## Joshua Scilex
-- What I did:
-- What I'm going to do:
-- Blockers: 
- 
 ## Kathryn Olsen
 - What I did:
 - What I'm going to do:
