@@ -88,9 +88,9 @@
 - Blockers: Need more sleep
  
 ## Nate Kappler
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Learnt APIcalls, Did P2 trigger
+- What I'm going to do: Custom report, portfolio
+- Blockers: None
 
 ## Yury Pushkarev
 - What I did: Lecture notes, practiced Apex integration
