@@ -78,7 +78,7 @@
 - Blockers: 
 
 ## Kathryn Olsen
-- What I did: Learned APEX apiCalls
+- What I did: Learned APEX apiCalls, Apex Integration Services
 - What I'm going to do: Learning VisualForce, SLDS
 - Blockers:  Need to complete Admin Exam
 
