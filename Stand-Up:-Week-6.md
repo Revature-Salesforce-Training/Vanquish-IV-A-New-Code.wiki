@@ -73,12 +73,12 @@
 # 06/02/22
  
 ## Alex Griggs
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
+- What I did: Finished an apex trigger and helper, and well as a good test for them
+- What I'm going to do: Write my portfolio, probably work on the visualforce requirement
+- Blockers: I've never used visualforce
 
 ## Kathryn Olsen
-- What I did: Learned APEX apiCalls, Apex Integration Services
+- What I did: Learned APEX apiCalls
 - What I'm going to do: Learning VisualForce, SLDS
 - Blockers:  Need to complete Admin Exam
 
