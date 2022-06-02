@@ -83,9 +83,9 @@
 - Blockers:  Need to complete Admin Exam
 
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Worked on Trailhead, P2
+- What I'm going to do: More P2
+- Blockers: Need more sleep
  
 ## Nate Kappler
 - What I did:
