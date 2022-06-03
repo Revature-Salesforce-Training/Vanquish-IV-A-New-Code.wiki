@@ -100,9 +100,9 @@
 # 06/03/22
  
 ## Alex Griggs
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
+- What I did: Learned visualforce
+- What I'm going to do: Continue P2 work
+- Blockers: A lot of this stuff is still unfamiliar
 
 ## Kathryn Olsen
 - What I did:  VisualForce, SDLS
