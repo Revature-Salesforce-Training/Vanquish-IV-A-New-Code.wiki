@@ -110,9 +110,9 @@
 - Blockers: Study New Material and take Admin Cert
 
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Worked on Visualforce/Testing for P2
+- What I'm going to do: More P2 work
+- Blockers: None
  
 ## Nate Kappler
 - What I did:
