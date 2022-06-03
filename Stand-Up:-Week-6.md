@@ -115,9 +115,9 @@
 - Blockers: None
  
 ## Nate Kappler
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Learnt Visualforce and practiced it
+- What I'm going to do: P2 work
+- Blockers: None
 
 ## Yury Pushkarev
 - What I did: Lecture Notes/ Visualforce page, P2
