@@ -105,9 +105,9 @@
 - Blockers: 
 
 ## Kathryn Olsen
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did:  VisualForce, SDLS
+- What I'm going to do: Study New Material
+- Blockers: Study New Material and take Admin Cert
 
 ## Kory Iwahashi
 - What I did:
