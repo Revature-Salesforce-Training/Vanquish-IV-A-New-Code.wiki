@@ -1,9 +1,9 @@
 # 06/06/22
  
 ## Alex Griggs
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
+- What I did: Spent a while figuring out visualforce
+- What I'm going to do: Figure out what to use visualforce for
+- Blockers: Still not really clear on what use would be appropriate
 
 ## Kathryn Olsen
 - What I did:
