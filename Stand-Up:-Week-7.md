@@ -11,9 +11,9 @@
 - Blockers: 
 
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Worked on P2 Visualforce
+- What I'm going to do: Platform Events, Visualforce
+- Blockers: None
  
 ## Nate Kappler
 - What I did:
