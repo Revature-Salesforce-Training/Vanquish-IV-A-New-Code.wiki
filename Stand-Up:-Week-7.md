@@ -16,9 +16,9 @@
 - Blockers: None
  
 ## Nate Kappler
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Worked on P2
+- What I'm going to do: Quizzes and visualforce testing
+- Blockers: None
 
 ## Yury Pushkarev
 - What I did: Lecture Notes | P2
