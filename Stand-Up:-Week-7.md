@@ -6,9 +6,9 @@
 - Blockers: Still not really clear on what use would be appropriate
 
 ## Kathryn Olsen
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Visualforce
+- What I'm going to do: Visualforce, P2
+- Blockers: Study, Cert 
 
 ## Kory Iwahashi
 - What I did: Worked on P2 Visualforce
