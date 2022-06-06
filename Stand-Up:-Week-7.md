@@ -21,9 +21,9 @@
 - Blockers: 
 
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
-- Blockers:
+- What I did: Lecture Notes | P2
+- What I'm going to do: Quizzez | Lecture Notes 
+- Blockers: Testing
  
 # 06/07/22
  
