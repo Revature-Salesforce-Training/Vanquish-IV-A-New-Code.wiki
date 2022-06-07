@@ -38,9 +38,9 @@
 - Blockers: 
 
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: P2 Visualforce Home, About Page
+- What I'm going to do: Apply styles to rest of pages, Testing on Visualforce/Trigger
+- Blockers: Frustrations with front end code, Salesforce being slow
  
 ## Nate Kappler
 - What I did:
