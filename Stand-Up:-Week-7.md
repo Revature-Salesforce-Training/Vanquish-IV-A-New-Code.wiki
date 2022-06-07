@@ -33,9 +33,9 @@
 - Blockers: Feeling a little unwell, but still well enough for today's activities
 
 ## Kathryn Olsen
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: P2
+- What I'm going to do: P2, QC
+- Blockers: Feeling sick
 
 ## Kory Iwahashi
 - What I did: P2 Visualforce Home, About Page
