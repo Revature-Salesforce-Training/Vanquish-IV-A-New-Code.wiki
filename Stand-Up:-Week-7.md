@@ -33,9 +33,9 @@
 - Blockers: Feeling a little unwell, but still well enough for today's activities
 
 ## Kathryn Olsen
-- What I did: P2
-- What I'm going to do: P2, QC
-- Blockers: Feeling sick
+- What I did:
+- What I'm going to do:
+- Blockers: 
 
 ## Kory Iwahashi
 - What I did: P2 Visualforce Home, About Page
@@ -43,9 +43,9 @@
 - Blockers: Frustrations with front end code, Salesforce being slow
  
 ## Nate Kappler
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: P2 Visualforce pages
+- What I'm going to do: Prep for P2 presentations
+- Blockers: Have trouble testing visualforce controller
 
 ## Yury Pushkarev
 - What I did: P2 | Lecture Notes | Quizzez
