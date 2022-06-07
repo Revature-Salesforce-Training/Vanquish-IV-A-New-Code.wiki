@@ -48,8 +48,8 @@
 - Blockers: 
 
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
+- What I did: P2 | Lecture Notes | Quizzez
+- What I'm going to do: QC | P2 Presentation
 - Blockers:
  
 # 06/08/22
