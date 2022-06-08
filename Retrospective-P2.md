@@ -10,9 +10,11 @@
 - Future improvements:
  
 ## Kory Iwahashi
-- Post-Project2 retrospectives:
-- Sample of code I am proud of:
-- Future improvements:
+- Post-Project2 retrospectives: Adding two new members to the group and losing two of our own members of the group was the most difficult adjustment to make. We were also limited to 5 members instead of 6, so more work for each of us individually. Using the Scrumban board for a project as a group for the first time was also new, and trying to figure out our schedules and time zones was a bit tedious. 
+
+- Sample of code I am proud of: Very happy with how the Navbar turned out and the respective background colors and images for our experience cloud. We were all able to get triggers to work as well.
+
+- Future improvements: Getting the Platform Event to function correctly and adding an external API. Testing was also difficult and could be more complete. 
  
 ## Nate Kappler
 - Post-Project2 retrospectives:
