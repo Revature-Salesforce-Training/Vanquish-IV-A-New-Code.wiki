@@ -70,9 +70,9 @@
 - Blockers: 
  
 ## Nate Kappler
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Got done with P2 work
+- What I'm going to do: P2 presentation
+- Blockers: None
 
 ## Yury Pushkarev
 - What I did: QC | Final preparations for P2
