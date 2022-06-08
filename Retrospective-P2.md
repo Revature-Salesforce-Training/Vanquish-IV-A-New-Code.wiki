@@ -26,7 +26,7 @@
 ## Nate Kappler
 - Post-Project2 retrospectives: I had some difficulty implementing the Visualforce controllers, but overall I think this project was very good practice for me and gave me good insight into how to efficiently code in apex. It was a bit strange hopping onto a new group/project but in time I got used to it and settled down with it.
 - Sample of code I am proud of: I like how clean i was able to make this controller method in particular 
-`public void clear(){
+``public void clear(){
         //Tells the page that it is no longer filtering results
         filterd = false;
         //Indicates that the filter button has been "unpressed" for offset calculations later
