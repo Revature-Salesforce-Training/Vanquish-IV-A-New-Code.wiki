@@ -22,9 +22,9 @@
 - Future improvements:
 
 ## Yury Pushkarev
-- Post-Project2 retrospectives: 
+- Post-Project2 retrospectives: I feel more comfortable with subjects learned during the lectures now. It was exciting to see different ways in which we accomplished the same/similar objectives. Looking forward to larger group.
 - Sample of code I am proud of:
-- Future improvements: 
+- Future improvements: I have to create a functioning platform event, a functioning API that is NOT Chuck Norris.  
  
  ## Group:
 - Post-Project2 retrospectives:
