@@ -3,11 +3,13 @@
 - Post-Project2 retrospectives: I haven't been able to get anything nontrivial to completely work in Visualforce; it was a major source of frustration. But testing and triggers seemed to go pretty well. It seems kind of awkward to make tests assert the finest details of a method, which leads to those details being overlooked, so I'm not sure if the solution is to make everyone write super rigorous tests or to make them test things manually. Or maybe I could specialize in testing.
 - Sample of code I am proud of: I thought I would have to hardcode a map to convert letters to gematria values, but then I noticed that the gematria table is just the ascii table plus two lines of code. Beautiful structure.
 
-```private static Integer ASCIIToGematria(Integer ascii)
+```
+private static Integer ASCIIToGematria(Integer ascii)
     {
         if (ascii < 97 || ascii > 122) return 0;
         return 6 * (ascii - 96);
-    }```
+    }
+```
 
 - Future improvements: I've been a little overwhelmed by some of the new content and I feel like I didn't put as much of it in the project as I should have. It's also been hard to find time for Trailhead, so I've resolved to use it more.
  
