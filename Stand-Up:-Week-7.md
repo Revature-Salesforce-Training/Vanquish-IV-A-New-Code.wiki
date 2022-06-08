@@ -65,9 +65,9 @@
 - Blockers: A lot of stuff to do.
 
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Finished P2
+- What I'm going to do:  Not sure
+- Blockers: Exhausted. Salesforce down for maintenance, javascript errors
  
 ## Nate Kappler
 - What I did: Got done with P2 work
