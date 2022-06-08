@@ -76,8 +76,8 @@
 
 ## Yury Pushkarev
 - What I did: QC | Final preparations for P2
-- What I'm going to do: P2 Presentation | Lecture notes | Sleep
-- Blockers:
+- What I'm going to do: P2 Presentation | Lecture notes | Read!!!
+- Blockers: Salesforce Errors
  
 # 06/09/22
  
