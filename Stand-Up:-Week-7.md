@@ -55,9 +55,9 @@
 # 06/08/22
  
 ## Alex Griggs
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
+- What I did: Finished P2, submitted a portfolio
+- What I'm going to do: Write the readme page for P2, maybe
+- Blockers: None
 
 ## Kathryn Olsen
 - What I did:
