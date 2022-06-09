@@ -82,9 +82,9 @@
 # 06/09/22
  
 ## Alex Griggs
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
+- What I did: Presented P2
+- What I'm going to do: Learning aura
+- Blockers: None
 
 ## Kathryn Olsen
 - What I did: P2, Trailmixes, study for Admin Cert
