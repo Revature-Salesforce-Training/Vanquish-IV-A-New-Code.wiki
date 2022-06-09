@@ -87,9 +87,9 @@
 - Blockers: 
 
 ## Kathryn Olsen
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: P2, Trailmixes, study for Admin Cert
+- What I'm going to do: Learn Aura, study new material, trailmixes, study for cert
+- Blockers: None
 
 ## Kory Iwahashi
 - What I did: Study for cert exam
