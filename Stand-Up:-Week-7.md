@@ -102,8 +102,8 @@
 - Blockers: 
 
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
+- What I did: P2 Presentation | Trailhead
+- What I'm going to do: Lecture Notes | Work on sample auras | Trailhead
 - Blockers: 
 
 # 06/10/22
