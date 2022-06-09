@@ -97,9 +97,9 @@
 - Blockers: None
  
 ## Nate Kappler
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: P2 presentation, portfolio
+- What I'm going to do: Aura learning
+- Blockers: none
 
 ## Yury Pushkarev
 - What I did: P2 Presentation | Trailhead
