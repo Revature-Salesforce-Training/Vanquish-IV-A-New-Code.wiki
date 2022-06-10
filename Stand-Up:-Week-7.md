@@ -129,6 +129,6 @@
 - Blockers: 
 
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
+- What I did: Aura Lecture 1 + Aura Challenges
+- What I'm going to do: Continue working on Aura
 - Blockers: 
