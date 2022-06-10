@@ -124,9 +124,9 @@
 - Blockers: 
  
 ## Nate Kappler
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Learnt new aura material
+- What I'm going to do: Continue learning aura, Trailheads
+- Blockers: A lot of new material to learn
 
 ## Yury Pushkarev
 - What I did: Aura Lecture 1 + Aura Challenges
