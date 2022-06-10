@@ -114,9 +114,9 @@
 - Blockers: 
 
 ## Kathryn Olsen
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Studied Aura most of the day, Trailmixes
+- What I'm going to do: Studying Aura and new material, study for cert exam
+- Blockers: Feeling better
 
 ## Kory Iwahashi
 - What I did:
