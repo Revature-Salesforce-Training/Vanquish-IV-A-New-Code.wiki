@@ -119,9 +119,9 @@
 - Blockers: Feeling better
 
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Study for cert exam
+- What I'm going to do: study for cert exam, trailhead
+- Blockers: None
  
 ## Nate Kappler
 - What I did: Learnt new aura material
