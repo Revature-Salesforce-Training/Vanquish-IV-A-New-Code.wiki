@@ -6,13 +6,13 @@
 - Blockers: 
 
 ## Kathryn Olsen
-- What I did:
-- What I'm going to do:
+- What I did: Trailhead, study week 7 content
+- What I'm going to do: Prep for QC
 - Blockers: 
 
 ## Kory Iwahashi
 - What I did: Trailhead, study week 7 content
-- What I'm going to do: Prep for QC
+- What I'm going to do: Prepare for QC
 - Blockers: None
  
 ## Nate Kappler
