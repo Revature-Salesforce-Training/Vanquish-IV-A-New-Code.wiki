@@ -16,9 +16,9 @@
 - Blockers: None
  
 ## Nate Kappler
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Trailheads, studied material 
+- What I'm going to do: More trailheads, Quizzes
+- Blockers: None
 
 ## Yury Pushkarev
 - What I did: Aura
