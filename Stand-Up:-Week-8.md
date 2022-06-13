@@ -1,9 +1,9 @@
 # 06/13/22
  
 ## Alex Griggs
-- What I did: 
-- What I'm going to do:  
-- Blockers: None
+- What I did: Learned some aura
+- What I'm going to do: Help with the aura challenge, maybe
+- Blockers: I'm still not very good with aura
 
 ## Kathryn Olsen
 - What I did: Trailhead, study week 7 content
