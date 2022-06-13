@@ -21,8 +21,8 @@
 - Blockers: 
 
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
+- What I did: Aura
+- What I'm going to do: Quizzez | Self-assessment | Lecture notes 
 - Blockers:
  
 # 06/14/22
