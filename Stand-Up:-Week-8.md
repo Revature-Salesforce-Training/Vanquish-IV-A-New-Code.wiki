@@ -3,7 +3,7 @@
 ## Alex Griggs
 - What I did: 
 - What I'm going to do:  
-- Blockers: 
+- Blockers: None
 
 ## Kathryn Olsen
 - What I did: Trailhead, study week 7 content
