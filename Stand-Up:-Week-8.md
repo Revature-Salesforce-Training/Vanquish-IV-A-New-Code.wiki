@@ -11,9 +11,9 @@
 - Blockers: 
 
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Trailhead, study week 7 content
+- What I'm going to do: Prep for QC
+- Blockers: None
  
 ## Nate Kappler
 - What I did:
