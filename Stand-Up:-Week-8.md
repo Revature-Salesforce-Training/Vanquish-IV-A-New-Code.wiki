@@ -28,14 +28,14 @@
 # 06/14/22
  
 ## Alex Griggs
-- What I did: Prepared for QC
-- What I'm going to do: Trailhead
-- Blockers: None
+- What I did: 
+- What I'm going to do:  
+- Blockers: 
 
 ## Kathryn Olsen
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Studied for QC
+- What I'm going to do: Study for Cert Exam and new content
+- Blockers: Lots to do
 
 ## Kory Iwahashi
 - What I did: Studied for QC
