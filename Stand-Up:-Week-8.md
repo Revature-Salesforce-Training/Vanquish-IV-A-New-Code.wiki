@@ -28,9 +28,9 @@
 # 06/14/22
  
 ## Alex Griggs
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
+- What I did: Prepared for QC
+- What I'm going to do: Trailhead
+- Blockers: None
 
 ## Kathryn Olsen
 - What I did:
