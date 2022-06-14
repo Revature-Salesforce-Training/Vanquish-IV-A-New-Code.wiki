@@ -43,9 +43,9 @@
 - Blockers: Not enough sleep
  
 ## Nate Kappler
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: Quizzes, Studied for QC
+- What I'm going to do: Study new content, QC
+- Blockers: None
 
 ## Yury Pushkarev
 - What I did: Quizzez | Self-assessment | Aura practice
