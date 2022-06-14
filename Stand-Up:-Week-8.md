@@ -48,8 +48,8 @@
 - Blockers: 
 
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
+- What I did: Quizzez | Self-assessment | Aura practice
+- What I'm going to do: QC | Aura practice | Lecture notes
 - Blockers:
  
 # 06/15/22
