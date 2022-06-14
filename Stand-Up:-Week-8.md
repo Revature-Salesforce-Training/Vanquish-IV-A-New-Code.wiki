@@ -38,9 +38,9 @@
 - Blockers: 
 
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Studied for QC
+- What I'm going to do: Study for Cert Exam
+- Blockers: Not enough sleep
  
 ## Nate Kappler
 - What I did:
