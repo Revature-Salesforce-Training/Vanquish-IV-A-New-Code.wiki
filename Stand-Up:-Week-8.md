@@ -65,9 +65,9 @@
 - Blockers: Trying to finish strong
 
 ## Kory Iwahashi
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: Study for cert exam
+- What I'm going to do: Study for cert exam
+- Blockers: None
  
 ## Nate Kappler
 - What I did:
