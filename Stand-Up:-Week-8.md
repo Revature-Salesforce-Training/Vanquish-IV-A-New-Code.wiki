@@ -55,9 +55,9 @@
 # 06/15/22
  
 ## Alex Griggs
-- What I did:
-- What I'm going to do:
-- Blockers:
+- What I did: Learned some LWC concepts
+- What I'm going to do: Probably going to do some LWC trailhead, think about what to do in P3
+- Blockers: I'm not good with frontend, but I want to make sure I have some competence in LWC
 
 ## Kathryn Olsen
 - What I did: QC | Studied for Admin Exam 
