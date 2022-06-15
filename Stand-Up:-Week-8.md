@@ -55,9 +55,9 @@
 # 06/15/22
  
 ## Alex Griggs
-- What I did: 
-- What I'm going to do:  
-- Blockers: 
+- What I did: QC | Studied for Admin Exam 
+- What I'm going to do:  New Content | Study for Admin Exam
+- Blockers: Trying to finish strong
 
 ## Kathryn Olsen
 - What I did:
