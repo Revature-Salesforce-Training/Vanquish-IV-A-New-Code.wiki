@@ -70,9 +70,9 @@
 - Blockers: None
  
 ## Nate Kappler
-- What I did:
-- What I'm going to do:
-- Blockers: 
+- What I did: QC, Trailheads
+- What I'm going to do: More Trailheads
+- Blockers: None
 
 ## Yury Pushkarev
 - What I did: QC | Intro to LWC lecture
