@@ -129,6 +129,6 @@
 - Blockers: 
 
 ## Yury Pushkarev
-- What I did:
-- What I'm going to do: 
-- Blockers: 
+- What I did: P3 | Lecture Notes | P3
+- What I'm going to do: Lecture Notes
+- Blockers: P3
